@@ -6,7 +6,6 @@ import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
 import { useGrammarData, PhaseKey, LevelKey } from "@/hooks/useGrammarData";
 import { getPhaseLabel, levels } from "@/data/phaseLabels";
-import { OfferingTypeBadge } from "@/components/OfferingTypeBadge";
 
 type Cat = "WW" | "WS" | "ZIN";
 interface A1Goal { code: string; cat: Cat; name: string; goalId?: string }

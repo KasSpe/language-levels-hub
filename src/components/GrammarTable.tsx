@@ -4,7 +4,6 @@ import { ChevronDown, ChevronRight, Pencil, ExternalLink } from "lucide-react";
 import { useGrammarData, type LevelKey, type PhaseKey, type PhaseContentRow } from "@/hooks/useGrammarData";
 import { getPhaseLabel, levels as allLevels } from "@/data/phaseLabels";
 import PhaseEditDialog from "./PhaseEditDialog";
-import { OfferingTypeBadge } from "./OfferingTypeBadge";
 
 interface Props {
   editable?: boolean;
