@@ -23,6 +23,7 @@ export type Database = {
           sort_order: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           icon?: string | null
@@ -44,38 +45,42 @@ export type Database = {
       goal_level_detail: {
         Row: {
           created_at: string
-          examples: Json
-          exercises: Json
+          examples: NonNullable<Json>
+          exercises: NonNullable<Json>
           explanation: string | null
-          explicit_contexts: Json
+          explicit_contexts: NonNullable<Json>
           goal_id: string
           id: string
-          implicit_contexts: Json
+          implicit_contexts: NonNullable<Json>
           level: string
+          offering: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
-          examples?: Json
-          exercises?: Json
+          examples?: NonNullable<Json>
+          exercises?: NonNullable<Json>
           explanation?: string | null
-          explicit_contexts?: Json
+          explicit_contexts?: NonNullable<Json>
           goal_id: string
           id?: string
-          implicit_contexts?: Json
+          implicit_contexts?: NonNullable<Json>
           level: string
+          offering?: string | null
           updated_at?: string
         }
         Update: {
           created_at?: string
-          examples?: Json
-          exercises?: Json
+          examples?: NonNullable<Json>
+          exercises?: NonNullable<Json>
           explanation?: string | null
-          explicit_contexts?: Json
+          explicit_contexts?: NonNullable<Json>
           goal_id?: string
           id?: string
-          implicit_contexts?: Json
+          implicit_contexts?: NonNullable<Json>
           level?: string
+          offering?: string | null
           updated_at?: string
         }
         Relationships: []
@@ -89,6 +94,7 @@ export type Database = {
           sort_order: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           domain_id: string
@@ -117,9 +123,9 @@ export type Database = {
       }
       phase_content: {
         Row: {
-          bullets: Json
+          bullets: NonNullable<Json>
           created_at: string
-          examples: Json
+          examples: NonNullable<Json>
           goal_id: string
           id: string
           level: Database["public"]["Enums"]["level_key"]
@@ -128,10 +134,11 @@ export type Database = {
           updated_at: string
           weight: number | null
         }
+        ComputedFields: never
         Insert: {
-          bullets?: Json
+          bullets?: NonNullable<Json>
           created_at?: string
-          examples?: Json
+          examples?: NonNullable<Json>
           goal_id: string
           id?: string
           level: Database["public"]["Enums"]["level_key"]
@@ -141,9 +148,9 @@ export type Database = {
           weight?: number | null
         }
         Update: {
-          bullets?: Json
+          bullets?: NonNullable<Json>
           created_at?: string
-          examples?: Json
+          examples?: NonNullable<Json>
           goal_id?: string
           id?: string
           level?: Database["public"]["Enums"]["level_key"]
@@ -169,6 +176,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string

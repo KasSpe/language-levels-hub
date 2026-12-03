@@ -1,0 +1,1 @@
+ALTER TABLE public.goal_level_detail ADD COLUMN IF NOT EXISTS offering text CHECK (offering IN ('expliciet','impliciet','beide'));
