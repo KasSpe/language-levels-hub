@@ -265,7 +265,6 @@ const GrammarTable = ({ editable = false }: Props) => {
                     {isZoomed ? (
                       <div className="p-3">
                         <div className="mb-3 font-semibold text-foreground md:hidden">{activeColumn}</div>
-                        <OfferingTypeBadge offering={offerings.get(`${goal.id}|${activeColumn}`)} />
                         <PhaseList goalId={goal.id} goalName={goal.name} level={activeColumn!} phasesMap={phasesMap} editable={editable} horizontal />
                       </div>
                     ) : (
@@ -273,7 +272,6 @@ const GrammarTable = ({ editable = false }: Props) => {
                         {columns.map((lvl, i) => (
                           <div key={lvl} className={`p-3 border-b md:border-b-0 border-border ${i < columns.length - 1 ? "md:border-r" : ""}`}>
                             <div className="mb-3 font-semibold text-foreground md:hidden">{lvl}</div>
-                            <OfferingTypeBadge offering={offerings.get(`${goal.id}|${lvl}`)} />
                             <PhaseList goalId={goal.id} goalName={goal.name} level={lvl} phasesMap={phasesMap} editable={editable} />
                           </div>
                         ))}

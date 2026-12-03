@@ -113,7 +113,6 @@ const A1Goals = () => {
                     {levels.map((lvl: LevelKey, i) => (
                       <div key={lvl} className={`p-3 text-sm border-b md:border-b-0 border-border ${i < levels.length - 1 ? "md:border-r" : ""}`}>
                         <div className="mb-3 font-semibold text-foreground md:hidden">{lvl}</div>
-                        <OfferingTypeBadge offering={g.goalId ? data?.offerings.get(`${g.goalId}|${lvl}`) : undefined} />
                         {g.goalId ? (
                           <div className="flex flex-col gap-2">
                             {PHASES.map((p) => {
