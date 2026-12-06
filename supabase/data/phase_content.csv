@@ -1,0 +1,356 @@
+id;goal_id;level;phase;title;bullets;examples;weight;created_at;updated_at
+119864d0-56e2-45e1-ba84-71bb72cec094;znw;A1;fase1;Start;"[""herkenning & basis: Start"",""– namen voor mensen, dieren en zaken""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+7b606eed-3ba3-42ab-965a-7bcbc4de123f;znw;A1;fase2;Inoefening · Start;"[""herkenning & basis: Inoefening"",""meervoud: Start"",""– meervoud op -en / -s / 's"",""verkleinwoord: Start"",""– verkleinwoord op -je, -tje, -etje, -kje, -pje""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+80799a37-f1ab-4cc1-a233-2166fc3a88f5;lidwoord;A1;fase2;Inoefening;[];[];2;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+c1e8aa26-5a9e-4273-aa85-66d4615595bf;lidwoord;A1;fase3;Start;"[""geen lidwoord""]";[];3;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+0af34a6e-aac9-4e82-bcb4-c791d3b08fb0;znw;A1;fase3;Inoefening;"[""herkenning & basis: Inoefening"",""meervoud: Inoefening"",""verkleinwoord: Inoefening""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+460ac27f-aa99-43a7-be39-a1dd889eb4b0;bn;A1;fase1;Start;"[""plaats & uitgang: Start"",""– geeft informatie over zn""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+4c8ff62f-a350-4a70-bc92-f8bf7931750a;bezittelijk-vnw;A1;fase1;;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+d4fb91e8-c735-44c4-a795-79850fff2710;bezittelijk-vnw;A1;fase3;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+73d08427-a401-4119-b076-97ee7bf7a704;aanwijzend-vnw;A1;fase1;;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+e20c2b74-1b0c-4080-a447-7f9e99899695;aanwijzend-vnw;A1;fase2;Start;"[""bijvoeglijk: deze, die, dit, dat""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+304604f0-d120-4f64-80fd-c487068eba39;voorzetsel;B1;fase3;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+9a862229-e3df-46fa-b365-da1e25d7925f;znw;B1;fase1;Inoefening;"[""herkenning & basis: Inoefening"",""meervoud: Inoefening"",""verkleinwoord: Inoefening"",""samenstellingen: Inoefening""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+8bdb7d43-027d-4cdb-af01-961b01c5c7f9;znw;B1;fase2;Verdieping · Inoefening;"[""herkenning & basis: Verdieping"",""– herkenning via achtervoegsels: -er, -heid, -in, -ing, -schap"",""– werkwoord als zn"",""meervoud: Inoefening"",""verkleinwoord: Inoefening"",""samenstellingen: Inoefening""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+ce3fcc88-8ed3-4603-a6b6-47e227f5bf66;znw;B1;fase3;Inoefening · Verdieping;"[""herkenning & basis: Inoefening"",""meervoud: Inoefening"",""verkleinwoord: Verdieping"",""– -tje / -pje / -etje / -kje + bijzonderheden"",""samenstellingen: Inoefening""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+ede2a113-8eef-4bdb-b5e9-737634465ef2;bn;B1;fase1;Inoefening;"[""plaats & uitgang: Inoefening"",""trappen van vergelijking: Inoefening""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+fe038b9d-d88f-4fac-a11a-2b8c187b6dbf;lidwoord;A2;fase2;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+2884dbfc-5a30-4660-9940-49ec609d7526;lidwoord;B1;fase1;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+606a7197-f678-4edb-947d-365fe09ccd98;lidwoord;B1;fase2;Verdieping · met woordenlijst;"[""100 meest frequente het-woorden""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+38f759c3-8fac-4a58-8339-31ff3d68ea75;lidwoord;B1;fase3;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+4134541a-cc83-4787-a5ab-03276a416acd;bn;B1;fase2;Verdieping;"[""plaats & uitgang: Verdieping"",""– achtervoegsels -lijk, -ig, -isch"",""– nooit / wel uitgang -e"",""– zelfstandig gebruik"",""– voltooid deelwoord als bn, stofnamen"",""trappen van vergelijking: Verdieping"",""– vorm + bijzondere vormen + gebruik""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+daae1042-6f2b-41c8-8306-27d242610c70;bn;B1;fase3;Inoefening;"[""plaats & uitgang: Inoefening"",""trappen van vergelijking: Inoefening"",""– gebruik""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+d52d8290-648c-4209-864c-0a4bd9de6d02;tw;B1;fase1;Inoefening · met woordenlijst;"[""hoofdtelwoord: Inoefening"",""rangtelwoord: Inoefening"",""onbepaald telwoord: Inoefening · met woordenlijst"",""– brede set onbepaalde telwoorden""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+bcfa1dee-59dc-4cd3-91f6-b95d9f280a05;aanwijzend-vnw;ALFA;fase1;—;[];"[""dit"",""dat""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+12fc8f40-cc8f-487f-80a9-97ff3dde2608;bezittelijk-vnw;B1;fase1;Inoefening;"[""zelfstandig + bijvoeglijk""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+015baa14-c9df-41a9-9b57-78257962a59f;lijdende-vorm;B1;fase3;Start;"[""vorm (oriëntatie)""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+5ef9851f-3437-4c77-8f71-aa1dbd5b208d;enkelvoudige-zinnen;A1;fase1;Start;"[""onderwerp 1ste plaats"",""persoonsvorm 2de plaats""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+e7f576f9-c936-459f-bc97-b54eb4e32bfd;enkelvoudige-zinnen;A1;fase2;Verdieping;"[""+ extra informatie op 3de plaats""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+e849e7d4-1401-419c-b3a9-f4be1f376c19;enkelvoudige-zinnen;A1;fase3;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+b57dfa73-8a03-470e-be3e-180528ac3f4c;woordsoorten-overig;ALFA;fase3;de, het, een;"[""ding-woord met de/het/een""]";"[""'huis' is een naamwoord.""]";;2026-05-31 14:12:00.789127+00;2026-11-23 13:31:16.009844+00
+4dc824a3-dc18-483a-a614-9dc817d065b9;vraagzinnen;ALFA;fase1;vraag herkennen;"[""vraag horen: stem omhoog"",""vraagteken (?) zien""]";[];;2026-11-23 13:31:16.009844+00;2026-11-23 13:31:16.009844+00
+b3773b59-ac15-4bd0-a712-0f91824de6ae;vraagzinnen;ALFA;fase2;vaste vragen;"[""Hoe heet je?"",""Waar woon je?""]";[];;2026-11-23 13:31:16.009844+00;2026-11-23 13:31:16.009844+00
+a8106fcb-08ac-48c0-96f0-82f66a182ef8;vraagzinnen;ALFA;fase3;vraagwoord;"[""wie, wat, waar, hoe""]";[];;2026-11-23 13:31:16.009844+00;2026-11-23 13:31:16.009844+00
+78d60e78-473e-4c0f-b646-34ba2737def8;tw;A1;fase2;Verdieping;"[""hoofdtelwoord: Verdieping"",""– 0-50, tientallen, honderdtallen"",""– gebruik: hoeveelheid en tijd""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+90ed8877-cb30-415c-872d-3a66839635b6;gebiedende-wijs;ALFA;fase1;opdracht begrijpen;"[""klasopdrachten: kijk, luister, schrijf""]";[];;2026-11-23 13:31:16.009844+00;2026-11-23 13:31:16.009844+00
+67ca7ce8-7827-4142-9ab2-aad8e4457ec5;tw;A1;fase3;Verdieping;"[""hoofdtelwoord: Verdieping"",""– 1000 – 1.000.000.000"",""– vorm en schrijfwijze""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+e065ff9c-60c4-42b4-9882-8a625781a1da;gebiedende-wijs;ALFA;fase2;opdracht doen;"[""korte opdracht: Kom hier. Ga zitten.""]";[];;2026-11-23 13:31:16.009844+00;2026-11-23 13:31:16.009844+00
+8e248225-9125-426a-83f4-a840e0b625f8;gebiedende-wijs;ALFA;fase3;opdracht geven;"[""zelf een korte opdracht zeggen""]";[];;2026-11-23 13:31:16.009844+00;2026-11-23 13:31:16.009844+00
+2cb92a4c-c3b4-4175-871e-b40f1e408481;voegwoord;A2;fase1;Verdieping;"[""nevenschikkend: Verdieping"",""– + dus"",""onderschikkend: Verdieping"",""– als, dat, of, omdat""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+c38ba10a-0ccc-40dd-add9-fbcac2785126;voegwoord;A2;fase2;Inoefening;"[""nevenschikkend: Inoefening"",""onderschikkend: Inoefening""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+d03b1552-8db3-4b0a-9c6c-ae234746d869;voegwoord;A2;fase3;Inoefening;"[""nevenschikkend: Inoefening"",""onderschikkend: Inoefening""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+4ade7e26-0e7f-4e4d-8985-0de102942052;znw;A2;fase1;Inoefening;"[""herkenning & basis: Inoefening"",""meervoud: Inoefening"",""– geen meervoud"",""verkleinwoord: Inoefening""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+aedceccc-bf25-44aa-9290-00f39780bb44;znw;A2;fase2;Inoefening · Verdieping · Start;"[""herkenning & basis: Inoefening"",""meervoud: Verdieping"",""– uitzonderingen"",""verkleinwoord: Inoefening"",""samenstellingen: Start"",""– ZN+ZN"",""– tussenvoegsel -s / -en""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+5131f7f9-4506-4e5a-bc7b-ca11a87cd2fd;znw;A2;fase3;Inoefening;"[""herkenning & basis: Inoefening"",""meervoud: Inoefening"",""verkleinwoord: Inoefening"",""samenstellingen: Inoefening""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+8311f2f8-4b34-4d50-ab09-8473131bf926;lidwoord;A2;fase3;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+c2f0d502-d5fc-456b-9604-9c4fafedd574;bn;A2;fase1;Inoefening;"[""plaats & uitgang: Inoefening"",""trappen van vergelijking: Inoefening""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+724525a7-336a-4624-9882-be5b038fd076;bn;A2;fase2;Verdieping · Inoefening;"[""plaats & uitgang: Verdieping"",""– zelfstandig gebruik"",""trappen van vergelijking: Inoefening""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+74b58cba-4e8c-4456-836b-093f7ad173df;samengestelde-zinnen;B1;fase1;Inoefening;"[""nevenschikking: Inoefening"",""– hoofdzin + hoofdzin"",""onderschikking: Inoefening""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+29d868de-a8fe-4f26-a879-21afd6b85753;samengestelde-zinnen;B1;fase2;Inoefening;"[""nevenschikking: Inoefening"",""– hoofdzin + hoofdzin"",""onderschikking: Inoefening"",""– hoofdzin + bijzin""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+0c502f71-df90-4d1d-91a8-233697f51311;samengestelde-zinnen;B1;fase3;Inoefening;"[""nevenschikking: Inoefening"",""– hoofdzin + hoofdzin"",""onderschikking: Inoefening"",""– hoofdzin + bijzin""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+b0a2cf07-bf51-4f2f-ab89-fe05156f64ca;bijzondere-constructies;A2;fase1;Start;"[""aan het + infinitief: Start"",""– aan het + inf""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+b8eac328-ecfb-4a1c-a8e3-49527639f584;bijzondere-constructies;A2;fase2;Inoefening · Start;"[""aan het + infinitief: Inoefening"",""om te + infinitief: Start"",""– om te + andere ww + te""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+3a672e13-2069-43ed-a35f-e2cd5ababf42;bijzondere-constructies;A2;fase3;Inoefening · Start;"[""aan het + infinitief: Inoefening"",""om te + infinitief: Inoefening"",""laten: Start"",""– laten""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+8b1ce69e-d392-4370-8f50-542018bc2765;bijzondere-constructies;B1;fase1;Inoefening;"[""aan het + infinitief: Inoefening"",""– aan het + inf"",""om te + infinitief: Inoefening"",""– om te + inf"",""laten: Inoefening""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+e453d952-5a7e-48fa-a1c6-b3033fb821a6;bijzondere-constructies;B1;fase2;Inoefening · Start;"[""aan het + infinitief: Inoefening"",""om te + infinitief: Inoefening"",""laten: Inoefening"",""– laten"",""houdingswerkwoorden + te: Start"",""– zitten / staan / liggen + te"",""andere ww + te / infinitief zonder te: Start"",""– ander ww + te"",""– ininitief zonder te""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+ec7baf14-c0c3-431f-9812-bfa9a824ed57;bijzondere-constructies;B1;fase3;Inoefening;"[""aan het + infinitief: Inoefening"",""om te + infinitief: Inoefening"",""laten: Inoefening"",""houdingswerkwoorden + te: Inoefening"",""andere ww + te / infinitief zonder te: Inoefening""]";[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+08c95da2-19c4-439b-97c5-663b79bc9c33;voegwoord;ALFA;fase3;—;[];"[""Ik werk en ik studeer.""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+84f3cce4-6339-4f8c-bfcc-3cb44dce471d;lidwoord;ALFA;fase1;Lidwoord herkennen;"[""Het lidwoord staat vóór het naamwoord."",""de, het, een horen en nazeggen.""]";"[""de man"",""het kind"",""een huis""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+b0c5ed46-aa6b-4c10-b75e-41da77f5f7fd;lidwoord;ALFA;fase2;de en het;"[""de bij de-woorden en bij meervoud."",""het bij het-woorden."",""Lidwoord samen met het woord leren.""]";"[""de tafel"",""het boek"",""een appel""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+64293866-d92e-40e4-a782-97f8062ed18a;lidwoord;ALFA;fase3;een;"[""een als iets nieuw of onbekend is."",""'Ik zie een …' nazeggen.""]";"[""Ik wil een koffie."",""Geef mij het brood.""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+44334a9d-6ba3-437a-b6cb-4a8830814e11;znw;ALFA;fase1;Wat is een naamwoord?;"[""Namen voor mensen, dieren en dingen."",""Voorwerp aanwijzen en benoemen.""]";"[""stoel"",""hand"",""brood""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+9a24c3c5-1cff-41e0-abc7-458b059bd477;znw;ALFA;fase2;Meervoud;"[""Meervoud op -en."",""Meervoud op -s."",""Vooral horen en nazeggen.""]";"[""een tafel – twee tafels"",""een boek – twee boeken""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+c496a1eb-e7c4-44fd-b52c-0bc66abaecad;znw;ALFA;fase3;Verkleinwoord;"[""Woorden op -je: boek → boekje.""]";"[""Dit is een pen."",""Ik zie een hond.""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+342a5890-bd69-4635-af75-274080a62e06;bn;ALFA;fase1;Wat is een bijvoeglijk naamwoord?;"[""Zegt iets over het naamwoord."",""groot, klein, mooi, oud.""]";"[""groot"",""klein"",""rood""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+6b6071af-ea77-4fa4-935c-be5167f688b5;bn;ALFA;fase2;Plaats;"[""Na 'is': Het huis is groot."",""Vóór het naamwoord: de grote man.""]";"[""Het is groot."",""De auto is rood.""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+194449a6-605c-4f84-a9a3-c53e347c2ff3;bn;ALFA;fase3;Vergelijken;"[""groot – groter."",""Mondeling vergelijken met prenten.""]";"[""De stoel is klein en bruin.""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+2eb0bfae-4795-4029-bd13-3fa53743a4c4;tw;ALFA;fase1;Hoofdtelwoord;"[""Geeft een hoeveelheid aan."",""0 tot 20.""]";"[""een, twee, drie"",""tien, elf, twaalf""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+5612e209-22a4-4f4a-80ca-0a0414da214c;tw;ALFA;fase2;Getallen tot 50;"[""Tientallen."",""Cijfer en woord koppelen.""]";"[""Ik ben 35."",""Het kost 5 euro.""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+36c303ed-93d7-43e1-aac3-195959c99365;tw;ALFA;fase3;Tijd;"[""half, kwart over, kwart voor."",""Klok aanwijzen.""]";"[""Het is drie uur."",""Twee broden, alstublieft.""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+07aa4e65-6cdc-46d1-a9eb-0651fad4f7de;persoonlijk-vnw;ALFA;fase1;Als onderwerp;"[""Verwijst naar personen."",""ik, jij, hij, zij.""]";"[""ik"",""jij"",""hij"",""zij""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+004e575d-004a-42e9-bd98-4df26ccdc695;persoonlijk-vnw;ALFA;fase2;—;[];"[""Ik ben Ali."",""Jij bent Sara.""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+99953260-b06d-4a67-bb6d-487d43cf345f;persoonlijk-vnw;ALFA;fase3;Als voorwerp;"[""mij, jou, hem, haar."",""Vaak na een voorzetsel.""]";"[""Hoe heet jij? – Ik heet …""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+727de182-db9a-4b86-8984-7c6361b3a36f;bezittelijk-vnw;ALFA;fase1;—;[];"[""mijn pen"",""jouw boek""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+2a22d5c9-8002-49c0-a211-f7ca7145cb2a;bezittelijk-vnw;ALFA;fase2;Bijvoeglijk gebruikt;"[""Staat bij een naamwoord."",""Drukt bezit uit: mijn, jouw.""]";"[""Dit is mijn jas.""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+83c2a9e4-08eb-4072-a7e1-c861df62e0ed;bezittelijk-vnw;ALFA;fase3;Meer vormen;"[""zijn, haar."",""ons / onze.""]";"[""Dit is zijn tas."",""Dat is haar boek.""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+b830924f-9b6e-4dba-910e-f24a3e89835f;aanwijzend-vnw;ALFA;fase2;Bij een naamwoord;"[""deze/die, dit/dat."",""Dichtbij en veraf aanwijzen.""]";"[""Dit is een stoel."",""Dat is een raam.""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+e2df3eaf-af0f-43dd-9056-5642cf06c55d;aanwijzend-vnw;ALFA;fase3;Alleen gebruikt;"[""'Dit is …' / 'Dat is …'""]";"[""Deze pen is van mij."",""Die stoel is kapot.""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+738016d4-cb7a-467d-9020-bd072910951d;onbepaald-vnw;ALFA;fase1;—;[];"[""iets"",""niets"",""iemand""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+e0b19e2d-6054-4f0f-a8aa-f63643a9233a;onbepaald-vnw;ALFA;fase2;—;[];"[""Ik wil iets drinken.""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+dbb457a9-a799-4d58-95f5-5caa4a737af0;onbepaald-vnw;ALFA;fase3;Vormen;"[""iets, niets."",""iemand, niemand.""]";"[""Er is iemand aan de deur.""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+d7068f85-b863-4c34-886b-f3894b777fde;vragend-vnw;ALFA;fase1;Zelfstandig gebruikt;"[""wie, wat.""]";"[""wie"",""wat"",""waar""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+171fb411-60e8-4dcb-b5d5-39f496b11ff4;vragend-vnw;ALFA;fase2;—;[];"[""Wat is dit?"",""Waar is de wc?""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+54beec06-773b-490a-966b-a0042cc65cca;vragend-vnw;ALFA;fase3;Bijvoeglijk gebruikt;"[""welk(e).""]";"[""Wie is dat?"",""Wat kost dit?""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+c494c9b0-d959-425c-89df-c0c995038dda;voorzetsel;ALFA;fase1;Voorzetsels van plaats;"[""in, op, onder, naast, voor, achter."",""Met voorwerpen tonen.""]";"[""in"",""op"",""onder""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+ad7ff843-dee4-4ff9-91df-fefdb5cdfdc1;voorzetsel;ALFA;fase2;Voorzetsels van richting;"[""omhoog, omlaag."",""Met gebaren.""]";"[""op tafel"",""in de tas"",""onder de stoel""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+0d17bf77-65eb-4bcf-8b7e-2312a002a3fa;voorzetsel;ALFA;fase3;Voorzetsels van tijd;"[""om, in."",""In vaste zinnen.""]";"[""Het boek ligt op de stoel.""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+7ac83b42-1d7c-45f3-8ea0-50ae617451c4;voegwoord;ALFA;fase1;—;[];"[""brood en kaas"",""ik en jij""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+68e74a26-0b57-43d2-87b2-38a25a625dbe;voegwoord;ALFA;fase2;Nevenschikking;"[""en, of."",""Opsomming zeggen.""]";"[""Ik heet Ali en ik kom uit Syrië.""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+13518cec-61d7-4a05-87c7-bb9dda081a4c;ott;ALFA;fase1;Vorm;"[""ik-vorm: ik werk, ik woon."",""Als vast blok nazeggen.""]";"[""ik heet"",""ik woon"",""ik kom""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+5893ac2d-9bf3-4e37-994a-741fcd218675;ott;ALFA;fase2;Vorm + spelling;"[""jij/hij/zij: stam + t."",""Losse woorden kopiëren.""]";"[""Ik woon in Gent."",""Jij werkt hier.""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+211980f3-2742-447e-85c7-1bf609ea97cd;ott;ALFA;fase3;Vorm + spelling (versterken);"[""wij/jullie/zij: hele werkwoord.""]";"[""Hij woont in Brussel."",""Zij werkt in de winkel.""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+53716f69-a0c0-4194-9f31-b8581f690b1d;hebben-zijn-ott;ALFA;fase1;Vervoeging + gebruik;"[""ik ben / ik heb."",""Mondeling in vaste zinnen.""]";"[""Ik ben Ali."",""Ik heb een fiets.""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+9947f249-a05d-428b-9180-604536af38a7;hebben-zijn-ott;ALFA;fase2;Vervoeging + gebruik;"[""jij bent / jij hebt."",""hij is / hij heeft.""]";"[""Jij bent moe."",""Heb jij een pen?""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+c84195f2-4afa-4c32-ad14-24fef382ca02;hebben-zijn-ott;ALFA;fase3;—;[];"[""Zij is ziek."",""Hij heeft een kind.""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+799bf172-b7da-45a3-b00b-3f2667dec101;onpersoonlijke-ww;ALFA;fase1;—;[];"[""het regent"",""het sneeuwt"",""het waait""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+0f9501a2-4f61-4954-bba0-6a4dd76a2b80;onpersoonlijke-ww;ALFA;fase2;Werkwoorden met het weer;"[""het regent, het sneeuwt, het waait.""]";"[""Het is koud."",""Het is warm.""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+68919eae-7b24-460b-a8c4-85c37d665376;onpersoonlijke-ww;ALFA;fase3;het + tijd;"[""het is koud."",""het is acht uur.""]";"[""Vandaag regent het.""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+10768931-5e51-42fd-92a6-ff31830817d5;modale-ww;ALFA;fase1;—;[];"[""ik wil"",""ik kan""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+4cf85cf7-16fb-4e55-9f0e-24ea2ccd2b94;modale-ww;ALFA;fase2;—;[];"[""Ik wil water."",""Ik wil naar huis.""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+bcafcc91-cbd9-45b0-a1f7-ffc0a3e033fa;modale-ww;ALFA;fase3;Vormen;"[""willen, kunnen, moeten, mogen."",""'Ik wil eten.'""]";"[""Ik moet werken."",""Mag ik naar het toilet?""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+fc607293-19b5-4539-94b3-9ebfac1a5e04;enkelvoudige-zinnen;ALFA;fase1;Volgorde;"[""Onderwerp op de 1ste plaats."",""Persoonsvorm op de 2de plaats.""]";"[""Ik werk."",""Hij slaapt.""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+9b4f60b7-ae74-43ef-9da3-83de749a66dc;enkelvoudige-zinnen;ALFA;fase2;Volgorde;"[""Korte zin nazeggen."",""Woordkaarten in volgorde leggen.""]";"[""Ik drink koffie."",""Zij leest een boek.""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+3844caf8-82ff-4111-8571-306261f482ac;enkelvoudige-zinnen;ALFA;fase3;—;[];"[""Ik werk in de winkel.""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+9d5573dd-722f-4de2-89fa-3c5844188987;zinsdelen-aanduiden;ALFA;fase1;Basisonderdelen;"[""wie = onderwerp."",""doet = persoonsvorm.""]";"[""[Ik] [werk].""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+faeacaf9-ad6a-46d9-ac10-7b7bc67bb638;zinsdelen-aanduiden;ALFA;fase2;—;[];"[""[Ik] [drink] [water].""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+a67648be-c1b9-4bc6-b528-1c5cd73fa130;zinsdelen-aanduiden;ALFA;fase3;Didactische ondersteuning;"[""Kleurcodes: rood / geel / blauw."",""Pictogrammen.""]";"[""[Ik] [werk] [in de winkel].""]";;2026-05-31 14:12:00.789127+00;2026-08-26 11:21:29.257605+00
+98c382ab-dee4-4247-8d5a-b83f6ac17b10;voorzetsel;B1;fase2;Verdieping · met woordenlijst;"[""uitbreiding: reden, oorzaak, doel, middel + omtrent, qua, volgens, zonder"",""+ positiewerkwoorden in woordenlijst plaats""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+a2293745-9b72-46e5-b48b-61da3d4e1b33;bijwoord;A1;fase1;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+fe3ec57f-bf09-4ecb-b2eb-96746efb9809;bijwoord;A1;fase2;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+43e7866f-7ebf-4b9b-a65d-9618e668bbc1;bn;A1;fase2;Inoefening · Start;"[""plaats & uitgang: Inoefening"",""– staat voor zn"",""– staat na vorm van zijn"",""trappen van vergelijking: Start"",""– stellende / vergrotende / overtreffende trap"",""– onregelmatig: goed, graag, veel, weinig""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+207993ef-9338-45b1-94c0-c335ca1dcfda;bn;A1;fase3;Start · Inoefening;"[""plaats & uitgang: Start"",""– uitgang -e"",""trappen van vergelijking: Inoefening""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+a5e85b78-20ef-48c5-a6cf-4c95309ff7fc;bn;A2;fase3;Inoefening;"[""plaats & uitgang: Inoefening"",""trappen van vergelijking: Inoefening""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+3ab5f9a4-13a4-4b76-a75e-ae2a132326a1;bijwoord;A1;fase3;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+2fc1d471-3a7f-4e92-a952-458b22b3afc9;tw;A1;fase1;Start;"[""hoofdtelwoord: Start"",""– 0 tot 20"",""– hoeveelheid""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+914b4a5b-867f-4c60-b711-9e7eaae0492e;tw;A2;fase1;Inoefening · met woordenlijst;"[""hoofdtelwoord: Inoefening · met woordenlijst"",""– 1000–1.000.000.000"",""– uitspraak + gebruik (jaartallen, bedrag, maten, tijd…)"",""– veelvoud (-dubbel, -maal, -voudig)""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+20270a1e-add1-46a9-9af0-d335f606e5b9;bijwoord;A2;fase1;Start · met woordenlijst;"[""8 categorieën: plaats, tijd, vragend, modaliteit, frequentie, graad, hoedanigheid, ontkenning""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+92ed68c8-6a1c-46ae-81cf-e20826069bcd;tw;A2;fase3;Inoefening · Verdieping · met woordenlijst;"[""hoofdtelwoord: Inoefening"",""rangtelwoord: Inoefening"",""onbepaald telwoord: Verdieping · met woordenlijst"",""– enkele, geen, menige, verscheidene, verschillende, zat""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+ec25c4f0-499f-4a41-92a2-d74c24f05df6;persoonlijk-vnw;A2;fase1;Inoefening;"[""onderwerp: Inoefening"",""voorwerp: Inoefening""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+9dbb82e6-93da-4878-a889-2a0fc25c96e8;persoonlijk-vnw;A2;fase2;Inoefening;"[""onderwerp: Inoefening"",""voorwerp: Inoefening""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+b41325cd-c2c3-4c96-a51f-19c477cd09dd;woordsoorten-overig;ALFA;fase1;ding en doen;"[""ding-woord (tafel)"",""doe-woord (lopen)""]";"[""tafel (ding)"",""lopen (doen)"",""mooi (eigenschap)""]";;2026-05-31 14:12:00.789127+00;2026-11-23 13:31:16.009844+00
+bf0cf2f2-200e-49c0-9b95-3b59ec337ed5;woordsoorten-overig;ALFA;fase2;eigenschap;"[""eigenschap-woord (groot, klein)""]";"[""huis – wonen – mooi""]";;2026-05-31 14:12:00.789127+00;2026-11-23 13:31:16.009844+00
+34102f96-f3b9-4403-a0c7-e2576c3d6aa3;persoonlijk-vnw;A1;fase1;Start;"[""onderwerp: Start"",""– ik, jij/je, hij/zij/ze, wij/we, jullie, zij/ze"",""– nadrukvormen""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+c5767608-f8e9-47d5-9ae4-fbac39083721;bijwoord;A2;fase2;Inoefening;"[""zelfde categorieën""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+19e28d4f-6f5d-4d7b-b548-84bb17c4497a;bijwoord;A2;fase3;Verdieping;"[""+ trappen van vergelijking van bw"",""+ richting""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+5729d54e-b814-4a97-ac48-77d59173bc83;bijwoord;B1;fase1;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+be3356b3-9f59-4980-b775-550d0a81a373;persoonlijk-vnw;A1;fase2;Inoefening · Start;"[""onderwerp: Inoefening"",""voorwerp: Start"",""– andere vormen"",""– gebruik na voorzetsel""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+dd77fcb6-560c-4910-99e3-2b4ea81eeb18;persoonlijk-vnw;A1;fase3;Inoefening;"[""onderwerp: Inoefening"",""voorwerp: Inoefening""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+2ea7497e-0050-43fb-9308-5534a6ba2744;bijwoord;B1;fase2;Verdieping · met woordenlijst;"[""uitbreiding woordenschat alle categorieën""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+2bd57268-7844-48e9-95c1-50ebaf2b10d5;voegwoord;A1;fase1;;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+e7e4da79-18b0-40b2-90da-f9a7f27c09ed;bijwoord;B1;fase3;Start;"[""bijwoord 'er'""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+a41609ca-5449-4374-bc0a-991614c40e17;tw;B1;fase2;Inoefening · Verdieping;"[""hoofdtelwoord: Inoefening"",""rangtelwoord: Inoefening"",""onbepaald telwoord: Verdieping"",""– zelfstandig gebruik (+n bij personen)"",""– bijvoeglijk gebruik""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+0a48b15a-e534-46f7-969c-a82faa6e44c8;tw;B1;fase3;Inoefening;"[""hoofdtelwoord: Inoefening"",""rangtelwoord: Inoefening"",""onbepaald telwoord: Inoefening""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+1d73f235-ce59-4e98-8e0e-c7a9e94cc80c;persoonlijk-vnw;B1;fase1;Inoefening;"[""onderwerp: Inoefening"",""– als onderwerp + als voorwerp"",""voorwerp: Inoefening""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+ac3206fe-acf9-4cd3-bcba-436dfb5d2e39;bezittelijk-vnw;B1;fase2;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+a9f39a34-2902-4a43-9dad-b5e278bbc4d5;persoonlijk-vnw;B1;fase2;Inoefening;"[""onderwerp: Inoefening"",""voorwerp: Inoefening""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+078e44f1-1713-4ced-aa17-c4abe923b4fe;bezittelijk-vnw;B1;fase3;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+a9119efc-1964-4483-8b29-598fedd1e845;persoonlijk-vnw;B1;fase3;Inoefening;"[""onderwerp: Inoefening"",""voorwerp: Inoefening""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+404d51e5-9890-4c9e-8ece-8bc52b2a28f6;voegwoord;A1;fase2;Start;"[""nevenschikkend: Start"",""– en, of, maar, want""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+41f170bb-6697-490c-a9ab-9ed3f90efa19;voegwoord;A1;fase3;Inoefening · Start;"[""nevenschikkend: Inoefening"",""onderschikkend: Start"",""– omdat""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+0496bf17-afc8-47c8-93a4-0618804e2f73;voegwoord;B1;fase1;Inoefening;"[""nevenschikkend: Inoefening"",""– nevenschikkend"",""onderschikkend: Inoefening"",""– onderschikkend""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+c7cb616b-3786-46e7-adbf-16f6e8e76980;voegwoord;B1;fase2;Verdieping · met woordenlijst · Inoefening;"[""nevenschikkend: Verdieping · met woordenlijst"",""– uitbreiding"",""onderschikkend: Inoefening""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+243d18e6-2c26-4960-9eed-afa3ac3589a0;samengestelde-zinnen;A1;fase1;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+0ebd903e-92bb-410b-88b4-77ab89af450e;samengestelde-zinnen;A1;fase2;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+83af4960-fb77-4b3f-bf1a-038a4f7e612f;samengestelde-zinnen;A1;fase3;;"[""– via 'omdat'""]";[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+8606474e-9d21-4f2e-8eaf-b528e0c88c3e;samengestelde-zinnen;A2;fase1;Start;"[""nevenschikking: Start"",""– en, of, maar, want, dus""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+050c0214-dd76-4424-8419-c6f3b4f8137c;samengestelde-zinnen;A2;fase2;Inoefening · Start;"[""nevenschikking: Inoefening"",""– want"",""onderschikking: Start"",""– omdat""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+1f504881-fa55-4dd6-a177-1b4d966797ea;samengestelde-zinnen;A2;fase3;Inoefening;"[""nevenschikking: Inoefening"",""– nevenschikking"",""onderschikking: Inoefening"",""– onderschikking""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+6d49d8ce-61d2-490e-9a25-0bf6cca8296a;lidwoord;A1;fase1;Start;"[""bepaald en onbepaald"",""staat voor zn""]";[];1;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+5396aab4-bef4-408a-95d8-e50a0000fa81;ott;A1;fase1;Start;"[""vorm""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+eace66b1-23eb-4581-96ac-069be1b64570;ott;A1;fase2;Inoefening;"[""vorm + spelling""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+07d2f871-c958-4e3f-9365-a11e297b430f;ott;A1;fase3;Inoefening;"[""vorm + spelling + gebruik""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+ce754149-d779-4a3b-a795-a84a6999cb71;ott;A2;fase1;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+ad8734aa-d38c-4bd6-a450-afcfef93796b;ott;A2;fase2;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+d387d8ad-e283-44a6-8584-0f63d81e700b;ott;A2;fase3;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+ff8537cd-696e-4e25-9874-7625b75de7cc;ott;B1;fase1;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+054cea54-b802-4d3e-95a8-e01861ceb57a;ott;B1;fase2;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+bcc034da-67f0-4150-aa6d-979b2b238f4b;ott;B1;fase3;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+369db0bf-2d31-40cf-bd9d-8e7a75d030fd;ovt;A1;fase1;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+04f7ba03-0413-48b7-a4c6-79ecaa432013;ovt;A1;fase2;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+c75f3883-8e2a-46f4-9558-9ae053572ec2;ovt;A1;fase3;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+5e42ef4d-b236-4c7d-b9bb-55a6d392fe1d;ovt;A2;fase1;Start;"[""regelmatige vorm + gebruik""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+64a86065-e888-4bde-8655-30aa1f155a60;ovt;A2;fase2;Inoefening;"[""vorm + gebruik""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+617d1393-e60c-452e-aa0b-10570a7288f3;ovt;A2;fase3;Inoefening;"[""vorm""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+693683b3-d27b-44e0-a86c-9c08697116f8;ovt;B1;fase1;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+ed56f108-4e16-4b76-aa28-092483d9e1ba;ovt;B1;fase2;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+d8e94dac-dd5b-46e6-b5dd-2b048ee72286;ovt;B1;fase3;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+0069ba4b-5f55-4590-8b09-0c92b7934832;vtt;A1;fase2;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+a8779907-30b6-4b88-a606-f206aa28fdf1;hebben-zijn-ott;A1;fase1;Start;"[""OTT""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+c5064ef4-1a74-413f-8bbc-762975d17f05;hebben-zijn-ott;A1;fase2;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+65f3c7af-92eb-474d-b562-7dceb588dfe4;tw;A2;fase2;Inoefening · Start · met woordenlijst;"[""hoofdtelwoord: Inoefening"",""rangtelwoord: Start"",""– vorm + gebruik"",""onbepaald telwoord: Start · met woordenlijst"",""– een paar, enige, genoeg, sommige, veel, wat, weinig""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+e75e0d54-4f43-4070-b35c-64192fc8d3b0;lidwoord;A2;fase1;Inoefening;[];[];1;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+210fe358-79bc-4f13-b9ef-fff9b8b92a17;bezittelijk-vnw;A2;fase3;Verdieping;"[""bw + bn mogelijk tussen vnw en zn"",""onbeklemtoonde vormen (spreektaal)""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+72b2b225-11a0-4f5a-9229-39b6aa8d2da0;aanwijzend-vnw;A1;fase3;Verdieping;"[""zelfstandig gebruikt""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+a2e16e9e-62bd-4fba-a447-ba6bfeaff1d6;voegwoord;B1;fase3;Inoefening · Start;"[""nevenschikkend: Inoefening"",""onderschikkend: Start"",""– voegwoord + te + infinitief""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+e54d841f-7ee1-484b-b98b-a2937862e2d1;wederkerend-vnw;B1;fase2;Inoefening;"[""vorm + verwijzing + plaats""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+2cd8d499-188f-4e0b-8d2d-86f157b946e5;wederkerig-vnw;B1;fase2;Inoefening;"[""zelfstandig + bijvoeglijk + plaats""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+51f2e9ce-6587-4cc2-a070-c9c91ff66b9d;aanwijzend-vnw;A2;fase1;Inoefening;"[""bijvoeglijk + zelfstandig""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+80787c41-302b-437b-94b6-dfb664c6873e;aanwijzend-vnw;A2;fase2;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+2ecba59e-5d13-4cfc-8c3a-7dabc3633062;aanwijzend-vnw;A2;fase3;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+3c38bafc-d1aa-4127-afe8-e9b1c17f305d;onbepaald-vnw;A1;fase3;Start · met woordenlijst;"[""bijvoeglijk: ieder(e), elk(e)"",""zelfstandig: ieder, elk, alles, wat, wie, allemaal""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+35bac265-3b4a-448c-8e09-6646e6c28e5c;onbepaald-vnw;A2;fase1;Inoefening · met woordenlijst;"[""uitbreiding set""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+7303f4c2-8b50-4334-8d92-413239402d48;onbepaald-vnw;A2;fase2;Verdieping · met woordenlijst;"[""iedereen, iemand, men, niemand, iets, niets…""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+979a30f2-7b32-45af-af29-44e673f8b904;onbepaald-vnw;A2;fase3;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+3b0ab752-cc79-460a-a09f-cadc7ad29311;betrekkelijk-vnw;A2;fase2;Start;"[""die (de-woord), dat (het-woord)"",""wie/wat zelfstandig""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+44c3f517-c17d-4ce1-b2be-646c1b0a93e1;betrekkelijk-vnw;A2;fase3;Inoefening;"[""herhaling + versteviging""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+a5e7d709-6ce1-4eee-b5fe-eaf4cee93001;betrekkelijk-vnw;B1;fase1;;"[""– oriëntatie B2: die, dat, waar + voorzetsel""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+e397c5ee-89ca-4782-a2db-fd4e185a79fd;vragend-vnw;A1;fase1;Start;"[""zelfstandig: wie, wat""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+74e1b5bd-be72-4dd7-b748-632ee39b6993;vragend-vnw;A1;fase2;Verdieping;"[""bijvoeglijk: welk(e)""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+6066b81c-2111-4cdf-a4ec-59069672ae00;vragend-vnw;A1;fase3;Inoefening;"[""wie/wat + welk(e)""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+3fc62b20-bef0-4718-9da5-31cf92095a11;vragend-vnw;A2;fase1;Inoefening;"[""wie, wat, welk(e)""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+9896f342-2cf6-443e-9786-f84d513e3097;vragend-vnw;A2;fase2;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+fb6a44ff-70eb-46b5-ad5b-620fb9010451;vragend-vnw;A2;fase3;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+881c1f47-e9f1-43f9-a68a-6c0ba3b6ff19;vragend-vnw;B1;fase1;Inoefening;"[""zelfstandig + bijvoeglijk""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+60d34b50-09aa-4fc7-9e50-937e1f4bc674;vragend-vnw;B1;fase2;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+cae353a0-6f40-4e08-a6c5-f44336213e59;vragend-vnw;B1;fase3;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+2f9e6c7a-1986-4440-905f-cd8333939cb3;voorzetsel;A1;fase1;Start · met woordenlijst;"[""plaats (13) + tijd (9)""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+bb8b46b8-afdc-4320-971e-d7fdbbfaf598;voorzetsel;A1;fase2;Verdieping · met woordenlijst;"[""richting (8)""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+e700b235-585f-420a-b59b-2a0730564f3a;voorzetsel;A1;fase3;Verdieping · met woordenlijst;"[""andere (8)""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+0c948c00-c84b-4391-ae9d-10156fe97b8a;voorzetsel;A2;fase1;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+89bcad75-9a1a-4e6c-a71a-d323f31f5d4c;voorzetsel;A2;fase2;Inoefening · met woordenlijst;"[""alle categorieën (plaats, tijd, richting, andere)""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+b1a9330e-2f66-4909-a560-e17b353a208c;voorzetsel;A2;fase3;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+1a3cf452-309c-4787-8ce6-556a5241fec8;voorzetsel;B1;fase1;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+a3499793-ac43-4755-a216-c629758e2124;vtt;A1;fase3;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+6b333934-1bd3-488b-8b87-1c81e2172fd0;vtt;A2;fase1;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+80349ca9-8754-40f9-b5af-6c86daecd028;vtt;A2;fase2;Start;"[""vorm""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+4ef4741e-899e-4102-8636-aa7e80e596d2;vtt;A2;fase3;Inoefening;"[""vorm""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+02594135-522e-4f51-83fc-67b5cb4b157a;vtt;B1;fase1;Verdieping;"[""hulpwerkwoorden + voltooid deelwoord + plaats + onregelmatige vormen""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+21ecec5e-3e8b-4e55-a0f1-dc07924a9dcc;vtt;B1;fase2;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+c7855ea0-221f-4d17-b819-dd3a9bf306bb;vtt;B1;fase3;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+66b9dbd1-870b-4e93-a8fd-f98c19b7160d;ttt;A1;fase1;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+bf5e33f6-42fc-46c0-a7c1-37c1e85c1d36;ttt;A1;fase2;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+2ada7c37-4527-4f54-8aa1-87ff5c4aa4d3;ttt;A1;fase3;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+dca5dcfa-dd09-4dcc-880d-b3f6ad7d2cec;ttt;A2;fase1;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+a61a25b5-1c9f-4865-aa21-1cd81a3083f5;ttt;A2;fase2;Start;"[""gebruik + vervoeging""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+391dcc5e-f323-4b32-805d-fdf6c34beed7;ttt;A2;fase3;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+b60400c5-af64-4f40-b88b-666a31edaa0e;ttt;B1;fase1;Inoefening;"[""vorm + gebruik""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+f36e9693-9248-4b1a-b452-11bcd7f80519;ttt;B1;fase2;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+2cd3db0d-69c7-431c-997f-eaee42bd5e51;ttt;B1;fase3;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+a4323e26-22cf-4d1e-958d-5e22c71e211c;vttt;B1;fase1;Start;"[""vorm + gebruik""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+005ea12a-5f5c-43bd-bfb4-99a9383713f1;vttt;B1;fase2;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+ede1389f-44e0-4136-a007-3350e688e8f4;vttt;B1;fase3;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+0bed37be-8a8b-4750-b80d-555574da8207;ovtt;A2;fase3;Start;"[""gebruik + vervoeging""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+259a2c09-ca03-431e-bcc0-86bd6b8d30c2;ovtt;B1;fase1;Inoefening;"[""vorm + gebruik""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+846e3d2b-e305-4755-ab53-ca01c9cab8d6;ovtt;B1;fase2;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+cda41f31-d584-4cd0-a6a3-59b8a76e6e42;ovtt;B1;fase3;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+fa8c2e11-2c5e-4958-9e76-fa9d86440aab;hebben-zijn-ott;A1;fase3;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+4fe8a74c-ae7b-4ca1-a591-c7ed233644d9;hebben-zijn-ott;A2;fase1;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+d8209256-74e0-410d-bcf9-a0148465d8b5;hebben-zijn-ott;A2;fase2;Start;"[""VTT""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+57c91b87-7b66-472f-a7c3-13144ff74fd7;hebben-zijn-ott;A2;fase3;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+34e10efb-490b-449b-be33-50e35c60a400;hebben-zijn-ott;B1;fase1;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+81f8d0af-29f0-48fa-b5bb-3af2d8b35602;hebben-zijn-ott;B1;fase2;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+61173ea5-74ed-4a90-93ae-5319d29a83af;persoonlijk-vnw;A2;fase3;Inoefening;"[""onderwerp: Inoefening"",""voorwerp: Inoefening""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+235ea165-aec6-4a8a-8614-bf8343bf8927;wederkerend-vnw;A2;fase1;Start;"[""vorm (me/mij, je/u/zich, zich, ons…)"",""plaats""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+d2e56961-c865-4dfe-ac76-c16c0b5ddc5c;wederkerend-vnw;A2;fase2;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+7ecabe1c-1163-4c34-9516-e94cb92fcc1c;wederkerend-vnw;A2;fase3;Verdieping;"[""deel van wederkerende ww"",""zelf-vorm""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+64657d7d-9316-4631-902f-6a9d4927bf83;wederkerend-vnw;B1;fase1;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+24a6d530-4a0e-4516-9df5-864bca1253de;wederkerend-vnw;B1;fase3;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+d6ff3d4c-7894-4666-bb9b-fa4e35f4bedd;wederkerig-vnw;A2;fase2;Start;"[""elkaar / elkaars"",""gebruik na voorzetsel""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+04d623db-5863-45a1-939a-dc60bf928e98;wederkerig-vnw;A2;fase3;Verdieping;"[""spreektaal: mekaar / mekaars"",""gebruik als LV of MV""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+dbae61b5-5bff-478b-975e-e7d598ccc4f6;wederkerig-vnw;B1;fase1;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+c9a5b5d4-b35a-4378-a382-1d0fe77d213b;wederkerig-vnw;B1;fase3;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+a80d6eb7-5a66-4afc-8490-a648fd797354;bezittelijk-vnw;A1;fase2;Start;"[""bijvoeglijk gebruikt"",""ons/onze""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+c17a5722-fdda-4333-9e19-f5a11525450f;bezittelijk-vnw;A2;fase1;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+7e8a86fb-3307-4d66-a647-b6822b593192;bezittelijk-vnw;A2;fase2;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+81e733c3-8077-48af-817d-57d797722ae0;sterke-ww;B1;fase3;Inoefening;[];[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+35e46106-14c2-448c-9960-f046aaf32e09;eenlettergrepige-ww;A1;fase1;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+95da1365-c624-4595-98d7-c8163318a4c1;eenlettergrepige-ww;A1;fase2;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+3f14fe55-04b4-48f7-9bcc-78950aa09cce;eenlettergrepige-ww;A1;fase3;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+e7b1aee8-b3e1-4649-b76e-a972167ed7da;eenlettergrepige-ww;A2;fase1;Start;"[""OTT""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+1a36587f-9e43-4cf5-b11b-38c48ae2c4da;eenlettergrepige-ww;A2;fase2;Verdieping;"[""OVT + VTT""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+8635d85c-b33f-4afb-90c8-ca0c6069a792;eenlettergrepige-ww;A2;fase3;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+06f453c4-8b0e-4fee-9aee-f5f6085a53a4;enkelvoudige-zinnen;A2;fase3;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+d21c1dbc-63f9-4be1-baac-7e6a3c93199f;enkelvoudige-zinnen;B1;fase1;Inoefening;"[""O/PV/Tijd/LV/Plaats/2deWW/VZV"",""plaats van MV + inversie""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+da6431c6-8394-41e7-8eac-ae860db57413;enkelvoudige-zinnen;B1;fase2;Inoefening;"[""zelfde structuur""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+ef990c7e-3380-4fcc-81df-dd29218850fa;enkelvoudige-zinnen;B1;fase3;Inoefening;"[""zelfde structuur""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+f4c8a633-892c-43fb-b10b-62a616c37f52;vraagzinnen;A1;fase1;Start;"[""via vragend voornaamwoord + inversie""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+1b79b66a-5b15-4f1c-8f25-b3e3064e3c92;vraagzinnen;A1;fase2;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+4d063b42-65a4-49b9-9364-dfa407e036d9;vraagzinnen;A1;fase3;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+994d30ad-8228-4b24-8d3f-e329d849963f;vraagzinnen;A2;fase1;Inoefening;"[""vraagzinnen""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+71da31d4-ab24-4c41-bc4c-91739c0e9034;vraagzinnen;A2;fase2;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+48f202fc-cd8d-4a39-a71c-a2d687314fd8;vraagzinnen;A2;fase3;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+d0004ac8-5539-4eca-a86b-7e41b1fadc49;hebben-zijn-ott;B1;fase3;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+d7bf3c10-0eca-4461-aaea-6059e9da14c2;gaan-infinitief;A1;fase1;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+79310fa3-0cbf-4117-b586-7722392581df;gaan-infinitief;A1;fase2;Start;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+42918da1-0bab-4e38-b80a-bdc55134ece8;gaan-infinitief;A1;fase3;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+56e1ff37-a62a-4cc0-9676-68512b2d4ec1;gaan-infinitief;A2;fase1;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+13300d51-7939-47b3-86a9-229d9e20e078;gaan-infinitief;A2;fase2;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+dfec2ff6-854f-4ae9-b618-8a9b0941d27d;gaan-infinitief;A2;fase3;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+a30a0cb0-a8fd-41c2-9266-98cffe3b8124;gaan-infinitief;B1;fase1;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+f2ddbc63-b05e-4e02-ba34-fb8e41269283;gaan-infinitief;B1;fase2;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+263bab13-c087-43dc-86fd-240f325375d2;gaan-infinitief;B1;fase3;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+9afd547c-9dbb-40d8-b7b6-8f687fbd215c;onpersoonlijke-ww;A1;fase1;Start;"[""weerwerkwoorden""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+1dd561ca-eb48-476c-9a75-cfff57af5245;onpersoonlijke-ww;A1;fase2;Verdieping;"[""klok lezen""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+c23f37e7-a603-4a98-94f4-7345af36ef52;onpersoonlijke-ww;A1;fase3;Verdieping;"[""het + blijven / worden / zijn""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+b5071aec-65db-4227-ad53-d94e24f32eac;onpersoonlijke-ww;A2;fase1;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+00c707c0-c4be-4c6a-9471-ed82b20df29b;onpersoonlijke-ww;A2;fase2;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+37ea87da-0f86-4739-8ebd-1768f34c15ef;onpersoonlijke-ww;A2;fase3;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+ba5355ae-219c-4bf4-976a-b2ab03ce36f3;onpersoonlijke-ww;B1;fase1;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+1f1d34f7-a648-4a5e-bbb2-41ea0f4c6218;onpersoonlijke-ww;B1;fase2;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+ca21a5d6-d948-438f-8a84-d2efe4676d40;onpersoonlijke-ww;B1;fase3;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+7c5e3074-aeeb-47bd-8100-cb28aa431123;gebiedende-wijs;A1;fase1;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+8172a25c-9c27-411a-88ef-e68eabaec319;gebiedende-wijs;A1;fase2;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+e0bba40e-54d6-4484-88d3-108485adaa2e;gebiedende-wijs;A1;fase3;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+d780d21b-89d1-4897-867f-e1f8ed7b3157;gebiedende-wijs;A2;fase1;Start;[];[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+41cb57ea-b621-45d1-b596-7f5196de5209;gebiedende-wijs;A2;fase2;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+9bf2e56f-31f5-4b07-a5ca-7372d8127c35;gebiedende-wijs;A2;fase3;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+2bac6556-5e18-45a4-b7ec-e375c0e5b001;gebiedende-wijs;B1;fase1;Verdieping;[];[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+ec7da5a9-5ba2-4eb1-bc54-af19fa5bb378;gebiedende-wijs;B1;fase2;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+bedcbc27-acd8-414a-a51f-73f10953667f;gebiedende-wijs;B1;fase3;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+b219749b-e7fb-4c56-b40d-ff6d2ca78a26;sterke-ww;A1;fase1;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+df78fa61-9a7b-4f66-a1e8-566df6723471;sterke-ww;A1;fase2;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+e822e571-574f-4082-a6d0-c7d9f6ae0556;sterke-ww;A1;fase3;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+c36edd53-2e92-436c-85b0-3a87a2e19343;sterke-ww;A2;fase1;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+eda9220b-d370-473a-98a5-97d3b51a43bd;sterke-ww;A2;fase2;Start · met woordenlijst;"[""OVT + VTT""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+799e137e-38e2-4b82-a9bd-fbc199adcd73;sterke-ww;A2;fase3;Inoefening;[];[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+49bedd71-c664-416b-8fcf-e933f7ed3019;sterke-ww;B1;fase1;Verdieping · met woordenlijst;[];[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+bfe141ac-c453-4e62-afde-5df78e9a3c13;sterke-ww;B1;fase2;Inoefening;[];[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+3136ea32-aa2e-4f63-a271-83f202c9d22a;eenlettergrepige-ww;B1;fase1;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+7a33f650-5b69-446c-8764-27f44c688ca6;eenlettergrepige-ww;B1;fase2;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+40146ec6-b8a1-45b2-802a-1cc2026e2754;eenlettergrepige-ww;B1;fase3;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+b036adf1-7be5-410c-ab4f-431e764c8cbd;modale-ww;A1;fase1;;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+23494e5a-b50b-484e-b513-30fd2c24ea41;modale-ww;A1;fase2;;"[""aanbod / eerste kennismaking""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+77e8c5b9-adf3-4636-8532-4b0e30b7d6fc;modale-ww;A1;fase3;Start;"[""kunnen, moeten, mogen, willen, zullen"",""modaal + 2de ww""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+bea81fe8-f546-4478-820a-d1331a676082;modale-ww;A2;fase1;Inoefening;"[""vervoeging + gebruik""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+6ed7b8c3-8b02-4dd6-94b7-1e283120b1bd;modale-ww;A2;fase2;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+61c56bcf-1555-4dba-b98b-7535197151a2;modale-ww;A2;fase3;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+5f7c87d5-ff83-4bc2-9e33-cddead6993cb;modale-ww;B1;fase1;Verdieping;"[""kunnen, moeten, mogen, willen, zullen, hoeven te"",""betekenis: moeten ↔ hoeven te""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+8afcd987-f7a3-4160-8719-8f0f1b7bc669;modale-ww;B1;fase2;Verdieping;"[""als hulpwerkwoord + als zelfstandig ww"",""voltooide tijd""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+02b7aa67-ee17-468e-ae05-9d0e294b40ad;modale-ww;B1;fase3;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+99463944-d057-4a0d-b63b-485a000ecd37;scheidbare-ww;A1;fase1;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+ef39a9e3-f209-4578-9256-c7fb5177a107;scheidbare-ww;A1;fase2;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+85e0c3d8-30d4-4a4c-93ea-bd466e8e9d12;scheidbare-ww;A1;fase3;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+1aa14d79-caf4-4a3d-b0ba-738162009816;scheidbare-ww;A2;fase1;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+b7499175-4433-4b32-b0b8-ac0f383444ac;scheidbare-ww;A2;fase2;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+309aeaef-1ca1-45c3-853b-e347790c5ae9;scheidbare-ww;A2;fase3;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+15ad4ec8-1146-47e3-b126-04811051515a;scheidbare-ww;B1;fase1;Start · met woordenlijst;"[""vorm + plaats + niet-scheidbaar""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+20a88500-6e96-4728-8ddd-ea0fec4c82ad;scheidbare-ww;B1;fase2;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+753456b7-f9d9-42f7-9c18-f4a07a88263c;scheidbare-ww;B1;fase3;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+8ca8154a-8d02-49a1-a3e9-9fc4b40a3ae5;wederkerende-ww;A2;fase2;Start;"[""wederkerende ww (+ vnw)""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+e547ae19-251d-4b43-93e7-8b541e32a0f4;wederkerende-ww;A2;fase3;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+9be10004-90d6-4641-b28f-0b5ec07dd26e;wederkerende-ww;B1;fase1;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+6a1646a3-3baa-4b0c-8ad4-8098ba9588a0;wederkerende-ww;B1;fase2;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+ad9f76b9-fb8f-456e-b30a-f5bf171d3e23;wederkerende-ww;B1;fase3;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+a1e35044-73ea-42a1-8e7c-251aa06ff1fe;lijdende-vorm;B1;fase1;;"[""– oriëntatie B2""]";[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+ea3b6a5f-dd62-421e-861b-755a71724863;enkelvoudige-zinnen;A2;fase1;Inoefening;"[""123 + inversie + voorzetselgroep / meewerkend vw""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+dda179e4-31f0-4788-a8dd-1771fedbf6ae;enkelvoudige-zinnen;A2;fase2;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+e9439e64-f8e5-4bad-ae27-22dab17d3f40;vraagzinnen;B1;fase1;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+c3118e6e-37f9-46a6-a5d1-a94a93262785;vraagzinnen;B1;fase2;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+8f2e75d4-560f-4ca5-b526-5f7395d4831c;vraagzinnen;B1;fase3;Inoefening;"[""vraagzin""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+6ac3272f-8df3-4c55-995e-15293c74d75c;gebiedende-wijs-zin;A1;fase1;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+95abb742-da85-4ab7-b407-1f41d8836a29;gebiedende-wijs-zin;A1;fase2;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+4d2d8231-db4a-4d63-a8bd-203301ac280c;gebiedende-wijs-zin;A1;fase3;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+972eb781-98c8-4d3d-8e4d-1c94485d0986;gebiedende-wijs-zin;A2;fase1;;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+2b4cbb70-6561-4d60-bd69-f9ed5a309861;gebiedende-wijs-zin;A2;fase2;Start;"[""gebruik (o.a. verzachtend)""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+7100b05e-a81f-4a1e-be74-1c4dff6dbc7c;gebiedende-wijs-zin;A2;fase3;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+e99ca06c-2d7e-4704-9303-994a661a3388;gebiedende-wijs-zin;B1;fase1;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+91537ea6-9ff1-41b3-9f76-1305abdd4198;gebiedende-wijs-zin;B1;fase2;Inoefening;[];[];;2026-11-25 07:48:54.193825+00;2026-12-02 08:54:19.825404+00
+c512292c-adaa-4505-9894-bea2396dbe13;gebiedende-wijs-zin;B1;fase3;Inoefening;"[""gebiedende wijs""]";[];;2026-11-19 10:06:46.983974+00;2026-12-02 08:54:19.825404+00
+b3b1e6e0-2729-47e2-aa9b-9de1f55f6441;zinsdelen-aanduiden;A1;fase1;Start;"[""123 / O-PV-E"",""Rood-Geel-Blauw / picto's""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+b66ad547-86c9-47f5-a636-8351cd956554;zinsdelen-aanduiden;A1;fase2;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+80e72d5b-e389-4881-9881-9413b1723ff8;zinsdelen-aanduiden;A1;fase3;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+db88212a-a754-48d7-b09a-a26ab45ba9c3;zinsdelen-aanduiden;A2;fase1;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+ab149670-2694-4903-b0d9-4f1acf0fa31c;zinsdelen-aanduiden;A2;fase2;Start;"[""O + P + Extra info""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+d4beeb42-ac2a-432f-8241-f0734ac96d7b;zinsdelen-aanduiden;A2;fase3;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+24bd10de-acf3-4236-9162-141d39e73a54;zinsdelen-aanduiden;B1;fase1;Verdieping;"[""Onderwerp, Persoonsvorm, Lijdend vw, Voorzetselvw, Meewerkend vw"",""herkennen: bijwoordelijke bepaling""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+d4f2807d-6f8e-40e9-9691-7022fcc99bfa;zinsdelen-aanduiden;B1;fase2;Verdieping;"[""+ Gezegde""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+4339de5e-9f04-4f77-ad5d-6ca4344bc3a6;zinsdelen-aanduiden;B1;fase3;Verdieping;"[""+ Handelend voorwerp + bijwoordelijke bepaling""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+52149624-10ef-4396-b903-3d17c3561eb8;woordsoorten-overig;A1;fase1;Start;"[""de/het/een, naamwoord, doe-woord, voorzetsel, ik-jij-woord, eigenschap-woord""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+dde989a9-c512-4dae-91e7-9a5935c22c06;woordsoorten-overig;A1;fase2;Inoefening;[];[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+0619d05d-b5f3-4bff-a099-d8004f34f1ab;woordsoorten-overig;A1;fase3;Verdieping;"[""lidwoord, naamwoord, werkwoord, voorzetsel, voornaamwoord, bijvoeglijk naamwoord""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+4aabf2f1-0e55-4f6e-b4c3-22f3594b5aca;woordsoorten-overig;A2;fase1;Inoefening;"[""lidwoord, zn, bn, telwoord, voorzetsel, voegwoord, werkwoord""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+a6c15698-1cbb-4148-b2e8-9198f09065bd;woordsoorten-overig;A2;fase2;Verdieping;"[""+ voornaamwoord, bijwoord, tussenwerpsel""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+59576f37-4e05-412e-9cbb-2f0897b19ae4;woordsoorten-overig;A2;fase3;Inoefening;"[""alle woordsoorten herkennen""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+2541c6a2-44b0-4c8b-8165-cfe6b0823a83;woordsoorten-overig;B1;fase1;Inoefening;"[""alle woordsoorten herkennen""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+164b8b8e-9c1d-4309-9594-0bc6defecd33;woordsoorten-overig;B1;fase2;Inoefening;"[""alle woordsoorten benoemen""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
+05696a64-1b16-4a89-802a-271473a6cf8b;woordsoorten-overig;B1;fase3;Inoefening;"[""alle woordsoorten benoemen""]";[];;2026-04-21 11:50:02.472533+00;2026-12-02 08:54:19.825404+00
