@@ -2,7 +2,7 @@ import type { PhaseContentRow, SubgoalInfo, SubgoalStatus } from "@/hooks/useGra
 
 /** Heeft deze fase zichtbare tabelinhoud (titel of bullets)? */
 export const hasTableContent = (row?: PhaseContentRow): boolean =>
-  !!row && (!!(row.title && row.title !== "—") || row.bullets.length > 0);
+  !!row && (!!(row.title && row.title !== "—") || row.bullets.length > 0 || row.examples.length > 0);
 
 /** Heeft deze fase iets om te tonen op de detailpagina? */
 export const hasPhaseInfo = (row?: PhaseContentRow): boolean =>
