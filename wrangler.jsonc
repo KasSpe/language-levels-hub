@@ -13,7 +13,7 @@
     {
       "binding": "DB",
       "database_name": "language-levels-hub",
-      "database_id": "d4d388cd-dc4f-4a83-a7b5-42752f0647f6",
+      "database_id": "985ae285-5808-4468-a11b-7eb46c3477cb",
       "migrations_dir": "migrations"
     }
   ],
