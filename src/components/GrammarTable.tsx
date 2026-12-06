@@ -32,6 +32,21 @@ const PhaseList = ({
   const [editing, setEditing] = useState<PhaseKey | null>(null);
   const current = editing ? phasesMap.get(`${goalId}|${level}|${editing}`) : undefined;
 
+  // Niets in alle drie de fases: één korte melding i.p.v. drie lege fases.
+  // In de beheerweergave blijven de fases staan, zodat je ze kunt invullen.
+  if (!editable) {
+    const rows = phaseKeys.map((pk) => phasesMap.get(`${goalId}|${level}|${pk}`));
+    if (!rows.some(hasTableContent)) {
+      const notes = rows.map(emptyPhaseNote);
+      if (notes.every((n) => n === "niet meer apart")) {
+        return <div className="text-sm italic text-muted-foreground/70">Op niveau {level} geen apart doel meer.</div>;
+      }
+      if (notes.every((n) => n === null)) {
+        return <div className="text-sm italic text-muted-foreground/70">Dit wordt niet behandeld op niveau {level}.</div>;
+      }
+    }
+  }
+
   return (
     <div className={horizontal ? "grid grid-cols-3 gap-3 text-sm" : "flex flex-col gap-2 text-sm"}>
       {phaseKeys.map((pk) => {
