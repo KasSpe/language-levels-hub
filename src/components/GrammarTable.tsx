@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { ChevronDown, ChevronRight, Pencil, ExternalLink } from "lucide-react";
 import { useGrammarData, type LevelKey, type PhaseKey, type PhaseContentRow } from "@/hooks/useGrammarData";
-import { getPhaseLabel, levels as allLevels } from "@/data/phaseLabels";
+import { getShortPhaseLabel, levels as allLevels } from "@/data/phaseLabels";
 import PhaseEditDialog from "./PhaseEditDialog";
 import { emptyPhaseNote, hasTableContent } from "@/lib/subgoals";
 
@@ -35,7 +35,7 @@ const PhaseList = ({
   return (
     <div className={horizontal ? "grid grid-cols-3 gap-3 text-sm" : "flex flex-col gap-2 text-sm"}>
       {phaseKeys.map((pk) => {
-        const p = { key: pk, label: getPhaseLabel(pk, level) };
+        const p = { key: pk, label: getShortPhaseLabel(pk) };
         const row = phasesMap.get(`${goalId}|${level}|${p.key}`);
         const hasContent = hasTableContent(row);
         const note = hasContent ? null : emptyPhaseNote(row);
