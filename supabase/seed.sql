@@ -1,7 +1,7 @@
 -- Inhoud van de Language Levels Hub-database.
 -- AUTOMATISCH GEGENEREERD door scripts/csv-to-seed.mjs op basis van supabase/data/*.csv.
 -- Niet met de hand bewerken: pas de CSV's aan en draai het script opnieuw.
--- Gegenereerd op: 2026-12-06T10:00:44.556Z
+-- Gegenereerd op: 2026-12-06T10:12:14.548Z
 
 BEGIN;
 

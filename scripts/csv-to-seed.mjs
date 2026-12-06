@@ -1,8 +1,10 @@
 #!/usr/bin/env node
-// Zet de CSV-exports uit Lovable Cloud (supabase/data/*.csv) om naar supabase/seed.sql.
+// Zet CSV-exports van de database (supabase/data/*.csv) om naar supabase/seed.sql
+// en supabase/setup/2-inhoud.sql.
 //
 // Gebruik:
-//   1. Exporteer in Lovable (Cloud → Database) de tabellen als CSV.
+//   1. Exporteer in Supabase (Table Editor → tabel → Export → CSV) de tabellen.
+//      Komma- en puntkomma-gescheiden CSV werken allebei.
 //   2. Vervang de bestanden in supabase/data/ (namen: domains.csv, goals.csv,
 //      phase_content.csv, goal_level_detail.csv).
 //   3. Voer uit:  node scripts/csv-to-seed.mjs
@@ -17,6 +19,7 @@ import { dirname, join } from "node:path";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dataDir = join(root, "supabase", "data");
 const outFile = join(root, "supabase", "seed.sql");
+const setupFile = join(root, "supabase", "setup", "2-inhoud.sql");
 
 // Volgorde is belangrijk vanwege foreign keys.
 const TABLES = [
@@ -33,7 +36,9 @@ const TABLES = [
 // Kolommen die NOT NULL zijn: een lege waarde wordt dan '' i.p.v. NULL.
 const NOT_NULL_TEXT = { domains: ["name"], goals: ["name", "domain_id"] };
 
-function parseCsv(text, sep = ";") {
+function parseCsv(text) {
+  const firstLine = text.slice(0, text.indexOf("\n"));
+  const sep = (firstLine.match(/;/g) ?? []).length > (firstLine.match(/,/g) ?? []).length ? ";" : ",";
   const rows = [];
   let row = [];
   let field = "";
@@ -104,4 +109,10 @@ for (const table of TABLES) {
 
 out += "\nCOMMIT;\n";
 writeFileSync(outFile, out);
-console.log(`Geschreven: ${outFile}`);
+writeFileSync(
+  setupFile,
+  "-- STAP 2 van 2: inhoud (domeinen, doelen, fase-inhoud, uitleg en oefeningen).\n" +
+    "-- Pas uitvoeren NADAT 1-structuur.sql gelukt is, in een nieuwe query.\n\n" +
+    out,
+);
+console.log(`Geschreven: ${outFile} en ${setupFile}`);
