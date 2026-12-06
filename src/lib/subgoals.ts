@@ -35,12 +35,19 @@ export const statusLabel: Record<SubgoalStatus, string> = {
 };
 
 export const statusClass: Record<SubgoalStatus, string> = {
-  start: "bg-amber-100 text-amber-900 border-amber-200",
-  inoefening: "bg-sky-50 text-sky-900 border-sky-200",
-  verdieping: "bg-violet-100 text-violet-900 border-violet-200",
+  start: "bg-orange-100 text-orange-900 border-orange-200",
+  inoefening: "bg-green-100 text-green-900 border-green-200",
+  verdieping: "bg-blue-100 text-blue-900 border-blue-200",
   impliciet: "bg-muted text-muted-foreground border-border",
   niet: "bg-muted text-muted-foreground border-border",
 };
+
+/** Kleurcode per fase: oranje = nieuwe materie, groen = inoefenen, blauw = afronden. */
+export const phaseColors = [
+  { status: "start", dot: "bg-orange-500", label: "Nieuwe materie" },
+  { status: "inoefening", dot: "bg-green-600", label: "Inoefenen" },
+  { status: "verdieping", dot: "bg-blue-600", label: "Afronden" },
+] as const;
 
 export const subgoalTexts = (subs: SubgoalInfo[]): string[] =>
   subs.flatMap((s) => [s.subdoel ?? "", ...s.punten]).filter(Boolean);
