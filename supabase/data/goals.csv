@@ -1,0 +1,39 @@
+id;domain_id;name;sort_order;created_at;updated_at
+znw;naamwoorden;Zelfstandig naamwoord;101;2026-04-21 11:50:02.472533+00;2026-11-25 07:51:39.803961+00
+bn;naamwoorden;Bijvoeglijk naamwoord;105;2026-04-21 11:50:02.472533+00;2026-11-25 07:51:39.94209+00
+tw;naamwoorden;Telwoord;107;2026-04-21 11:50:02.472533+00;2026-11-25 07:51:40.071713+00
+persoonlijk-vnw;voornaamwoorden;Persoonlijk voornaamwoord;200;2026-04-21 11:50:02.472533+00;2026-11-25 07:51:40.18777+00
+lidwoord;naamwoorden;Lidwoord;100;2026-04-21 11:50:02.472533+00;2026-11-25 07:48:53.92355+00
+wederkerend-vnw;voornaamwoorden;Wederkerend voornaamwoord;202;2026-11-19 10:06:46.782156+00;2026-11-25 07:48:53.92355+00
+wederkerig-vnw;voornaamwoorden;Wederkerig voornaamwoord;203;2026-11-19 10:06:46.782156+00;2026-11-25 07:48:53.92355+00
+bezittelijk-vnw;voornaamwoorden;Bezittelijk voornaamwoord;204;2026-04-21 11:50:02.472533+00;2026-11-25 07:48:53.92355+00
+aanwijzend-vnw;voornaamwoorden;Aanwijzend voornaamwoord;205;2026-04-21 11:50:02.472533+00;2026-11-25 07:48:53.92355+00
+onbepaald-vnw;voornaamwoorden;Onbepaald voornaamwoord;206;2026-04-21 11:50:02.472533+00;2026-11-25 07:48:53.92355+00
+betrekkelijk-vnw;voornaamwoorden;Betrekkelijk voornaamwoord;207;2026-11-19 10:06:46.782156+00;2026-11-25 07:48:53.92355+00
+vragend-vnw;voornaamwoorden;Vragend voornaamwoord;208;2026-04-21 11:50:02.472533+00;2026-11-25 07:48:53.92355+00
+voorzetsel;taalstructuur;Voorzetsel;300;2026-04-21 11:50:02.472533+00;2026-11-25 07:48:53.92355+00
+bijwoord;taalstructuur;Bijwoord;301;2026-11-19 10:06:46.782156+00;2026-11-25 07:48:53.92355+00
+ott;werkwoordstijden;Onvoltooid tegenwoordige tijd (OTT);400;2026-04-21 11:50:02.472533+00;2026-11-25 07:48:53.92355+00
+ovt;werkwoordstijden;Onvoltooid verleden tijd (OVT);401;2026-11-19 10:06:46.782156+00;2026-11-25 07:48:53.92355+00
+vtt;werkwoordstijden;Voltooid tegenwoordige tijd (VTT);402;2026-11-19 10:06:46.782156+00;2026-11-25 07:48:53.92355+00
+vttt;werkwoordstijden;Voltooid tegenwoordige toekomende tijd;404;2026-11-19 10:06:46.782156+00;2026-11-25 07:48:53.92355+00
+ovtt;werkwoordstijden;Onvoltooid verleden toekomende tijd (OVTT);405;2026-11-19 10:06:46.782156+00;2026-11-25 07:48:53.92355+00
+hebben-zijn-ott;specifieke-vormen;Hebben en zijn;500;2026-04-21 11:50:02.472533+00;2026-11-25 07:48:53.92355+00
+gaan-infinitief;specifieke-vormen;Gaan + infinitief;501;2026-11-19 10:06:46.782156+00;2026-11-25 07:48:53.92355+00
+onpersoonlijke-ww;specifieke-vormen;Onpersoonlijke werkwoorden;502;2026-04-21 11:50:02.472533+00;2026-11-25 07:48:53.92355+00
+gebiedende-wijs;specifieke-vormen;Gebiedende wijs;503;2026-11-19 10:06:46.782156+00;2026-11-25 07:48:53.92355+00
+sterke-ww;specifieke-vormen;Sterke werkwoorden;504;2026-11-19 10:06:46.782156+00;2026-11-25 07:48:53.92355+00
+eenlettergrepige-ww;specifieke-vormen;Eenlettergrepige werkwoorden (doen, gaan, slaan, zien, zijn…);505;2026-11-19 10:06:46.782156+00;2026-11-25 07:48:53.92355+00
+modale-ww;complexe-constructies;Modale werkwoorden;600;2026-04-21 11:50:02.472533+00;2026-11-25 07:48:53.92355+00
+scheidbare-ww;complexe-constructies;Scheidbare werkwoorden;601;2026-11-19 10:06:46.782156+00;2026-11-25 07:48:53.92355+00
+wederkerende-ww;complexe-constructies;Wederkerende werkwoorden;607;2026-11-19 10:06:46.782156+00;2026-11-25 07:48:53.92355+00
+lijdende-vorm;complexe-constructies;Lijdende vorm;608;2026-11-19 10:06:46.782156+00;2026-11-25 07:48:53.92355+00
+enkelvoudige-zinnen;zinsstructuren;Enkelvoudige zinnen (woordvolgorde / inversie);700;2026-04-21 11:50:02.472533+00;2026-11-25 07:48:53.92355+00
+vraagzinnen;zinsstructuren;Vraagzinnen;703;2026-11-19 10:06:46.782156+00;2026-11-25 07:48:53.92355+00
+gebiedende-wijs-zin;zinsstructuren;Gebiedende wijs in zinsconstructies;704;2026-11-19 10:06:46.782156+00;2026-11-25 07:48:53.92355+00
+zinsdelen-aanduiden;zinsdelen;Zinsdelen benoemen / aanduiden;800;2026-04-21 11:50:02.472533+00;2026-11-25 07:48:53.92355+00
+woordsoorten-overig;woordsoorten;Woordsoorten herkennen en benoemen;900;2026-04-21 11:50:02.472533+00;2026-11-25 07:48:53.92355+00
+voegwoord;taalstructuur;Voegwoord;302;2026-04-21 11:50:02.472533+00;2026-11-25 07:51:40.300218+00
+samengestelde-zinnen;zinsstructuren;Samengestelde zinnen;701;2026-11-19 10:06:46.782156+00;2026-11-25 07:51:40.498808+00
+bijzondere-constructies;complexe-constructies;Bijzondere constructies;602;2026-11-19 10:06:46.782156+00;2026-11-25 07:51:40.628269+00
+ttt;werkwoordstijden;Onvoltooid tegenwoordige toekomende tijd (OTTT);403;2026-11-19 10:06:46.782156+00;2026-12-03 15:25:03.983878+00
