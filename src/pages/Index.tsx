@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import GrammarTable from "@/components/GrammarTable";
+import IntroPanel from "@/components/IntroPanel";
 import { useAuth } from "@/hooks/useAuth";
 
 const Index = () => {
@@ -29,6 +30,7 @@ const Index = () => {
           )}
         </div>
       </div>
+      <IntroPanel />
       <GrammarTable />
     </div>
   );

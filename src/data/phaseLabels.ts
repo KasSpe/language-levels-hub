@@ -13,4 +13,8 @@ export const getPhaseLabel = (phase: PhaseKey, level: LevelKey): string => {
   return `Fase 3 - Overgang naar ${nextLevel[level] ?? "volgend niveau"}`;
 };
 
+/** Korte fasenaam voor de overzichtstabel; de uitleg staat in de intro. */
+export const getShortPhaseLabel = (phase: PhaseKey): string =>
+  phase === "fase1" ? "Fase 1" : phase === "fase2" ? "Fase 2" : "Fase 3";
+
 export const levels: LevelKey[] = ["ALFA", "A1", "A2", "B1"];
