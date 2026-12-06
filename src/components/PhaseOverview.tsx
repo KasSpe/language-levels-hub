@@ -1,0 +1,108 @@
+import type { PhaseContentRow, PhaseKey, SubgoalInfo } from "@/hooks/useGrammarData";
+import { HighlightText } from "@/components/SearchHighlight";
+import { statusClass, statusLabel } from "@/lib/subgoals";
+
+export interface PhaseEntry {
+  key: PhaseKey;
+  label: string;
+  row?: PhaseContentRow;
+}
+
+const Badge = ({ className, children }: { className: string; children: React.ReactNode }) => (
+  <span className={`inline-flex items-center rounded border px-1.5 py-0.5 text-xs font-medium ${className}`}>{children}</span>
+);
+
+const SubgoalLine = ({ s, tokens }: { s: SubgoalInfo; tokens: string[] }) => (
+  <li className="py-1">
+    <div className="flex flex-wrap items-center gap-1.5">
+      {s.subdoel && (
+        <span className="font-medium text-foreground mr-1">
+          <HighlightText text={s.subdoel} tokens={tokens} />
+        </span>
+      )}
+      {s.status && <Badge className={statusClass[s.status]}>{statusLabel[s.status]}</Badge>}
+      {s.aanbod === "impliciet" && s.status !== "impliciet" && (
+        <Badge className="bg-background text-muted-foreground border-border">impliciet</Badge>
+      )}
+      {s.woordenlijst && <Badge className="bg-emerald-50 text-emerald-900 border-emerald-200">📋 woordenlijst</Badge>}
+    </div>
+    {s.punten.length > 0 && (
+      <ul className="list-disc pl-5 text-sm text-muted-foreground mt-1">
+        {s.punten.map((p, i) => (
+          <li key={i}>
+            <HighlightText text={p} tokens={tokens} />
+          </li>
+        ))}
+      </ul>
+    )}
+  </li>
+);
+
+/** Fases van één niveau, met per subdoel de status, het aanbod en de inhoud. */
+export const PhaseOverview = ({ title, phases, tokens }: { title: string; phases: PhaseEntry[]; tokens: string[] }) => (
+  <section className="mb-8 border border-border rounded-lg p-5 bg-muted/20">
+    <h2 className="font-semibold mb-3">{title}</h2>
+    <div className="space-y-5">
+      {phases.map((p) => {
+        const subs = p.row?.subgoals.filter((s) => s.status !== "niet") ?? [];
+        return (
+          <div key={p.key}>
+            <div className="font-medium">
+              <HighlightText text={p.label} tokens={tokens} />
+            </div>
+            {subs.length > 0 ? (
+              <ul className="mt-1 divide-y divide-border/60">
+                {subs.map((s, i) => (
+                  <SubgoalLine key={i} s={s} tokens={tokens} />
+                ))}
+              </ul>
+            ) : (
+              <>
+                {p.row?.title && p.row.title !== "—" && (
+                  <div className="italic text-muted-foreground">
+                    <HighlightText text={p.row.title} tokens={tokens} />
+                  </div>
+                )}
+                {p.row && p.row.bullets.length > 0 && (
+                  <ul className="list-disc pl-5 text-sm text-muted-foreground mt-1">
+                    {p.row.bullets.map((b, i) => (
+                      <li key={i}>
+                        <HighlightText text={b} tokens={tokens} />
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </>
+            )}
+          </div>
+        );
+      })}
+    </div>
+    <details className="mt-5 text-sm text-muted-foreground">
+      <summary className="cursor-pointer select-none hover:text-foreground">Wat betekenen de labels?</summary>
+      <ul className="mt-2 space-y-1 pl-1">
+        <li><strong>🚩 Start</strong>: eerste expliciete aanbod van dit (sub)doel in deze fase.</li>
+        <li><strong>🔄 Inoefening</strong>: verdere inoefening en automatisering van wat eerder geïntroduceerd is.</li>
+        <li><strong>⬆ Verdieping</strong>: uitbreiding, complexere vormen of rijkere context.</li>
+        <li><strong>Impliciet</strong>: de leerling komt het tegen, maar het wordt nog niet expliciet uitgelegd of geëvalueerd. Zonder dit label wordt het expliciet aangeboden.</li>
+        <li><strong>📋 woordenlijst</strong>: bij dit subdoel hoort op dit niveau een (uitgebreide) woordenlijst.</li>
+      </ul>
+    </details>
+  </section>
+);
+
+/** Opmerkingen bij een doel, uit de kolom "Opmerkingen / knelpunten" van de leerlijn. */
+export const GoalRemarks = ({ remarks }: { remarks: { subdoel: string | null; tekst: string }[] }) =>
+  remarks.length === 0 ? null : (
+    <aside className="mb-6 rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm text-amber-950">
+      <div className="font-semibold mb-1">Opmerkingen bij de leerlijn</div>
+      <ul className="list-disc pl-5 space-y-0.5">
+        {remarks.map((r, i) => (
+          <li key={i}>
+            {r.subdoel && <span className="font-medium">{r.subdoel}: </span>}
+            {r.tekst}
+          </li>
+        ))}
+      </ul>
+    </aside>
+  );

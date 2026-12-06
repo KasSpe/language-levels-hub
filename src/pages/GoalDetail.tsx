@@ -13,6 +13,8 @@ import { getPhaseLabel, levels } from "@/data/phaseLabels";
 import { GoalNavSidebar } from "@/components/GoalNavSidebar";
 import { HighlightText, matchesTokens, useSearchTokens } from "@/components/SearchHighlight";
 import { SearchSuggestInput } from "@/components/SearchSuggestInput";
+import { PhaseOverview, GoalRemarks } from "@/components/PhaseOverview";
+import { hasPhaseInfo, isNotSeparateOnLevel, subgoalTexts } from "@/lib/subgoals";
 import { OfferingTypeBadge } from "@/components/OfferingTypeBadge";
 import { useMemo } from "react";
 
@@ -87,7 +89,7 @@ const GoalDetail = () => {
       levels.forEach((lvl) =>
         phaseKeys.forEach((key) => {
           const row = grammar.phases.get(`${goalId}|${lvl}|${key}`);
-          if (row) texts.push(row.title, ...row.bullets);
+          if (row) texts.push(row.title, ...row.bullets, ...subgoalTexts(row.subgoals));
         })
       );
     }
@@ -133,6 +135,8 @@ const GoalDetail = () => {
 
           <SearchSuggestInput value={searchQuery} onChange={setSearchQuery} corpus={searchCorpus} />
 
+          <GoalRemarks remarks={goal.remarks} />
+
         <nav className="sticky top-0 z-10 bg-background flex flex-wrap gap-2 mb-8 py-2 border-b border-border">
           {levels.map((lvl) => (
             <a
@@ -151,7 +155,8 @@ const GoalDetail = () => {
           const d = isEditing ? draft! : detail;
           const phasesForLevel = phaseKeys
             .map((key) => ({ key, label: getPhaseLabel(key, lvl), row: grammar.phases.get(`${goalId}|${lvl}|${key}`) }))
-            .filter((p) => p.row && (p.row.title || p.row.bullets.length > 0));
+            .filter((p) => hasPhaseInfo(p.row));
+          const notSeparate = isNotSeparateOnLevel(phaseKeys.map((key) => grammar.phases.get(`${goalId}|${lvl}|${key}`)));
 
           return (
             <section key={lvl} id={`niveau-${lvl}`} className="mb-12 scroll-mt-24">
@@ -178,37 +183,12 @@ const GoalDetail = () => {
                 )}
               </div>
               {phasesForLevel.length === 0 && !isEditing ? (
-                <div className="mb-6 rounded-lg border border-dashed border-border p-5 text-muted-foreground italic">Deze vaardigheid wordt niet behandeld op {lvl}.</div>
+                <div className="mb-6 rounded-lg border border-dashed border-border p-5 text-muted-foreground italic">{notSeparate ? `Op ${lvl} is dit geen apart doel meer.` : `Deze vaardigheid wordt niet behandeld op ${lvl}.`}</div>
               ) : (<>
 
               {!isEditing && <OfferingTypeBadge offering={detail} />}
               {phasesForLevel.length > 0 && (
-                <div className="mb-6 border border-border rounded-lg p-5 bg-muted/20">
-                  <h3 className="font-semibold mb-3">Fases voor {lvl}</h3>
-                  <div className="space-y-4">
-                    {phasesForLevel.map((p) => (
-                      <div key={p.key}>
-                        <div className="font-medium">
-                          <HighlightText text={p.label} tokens={searchTokens} />
-                        </div>
-                        {p.row?.title && p.row.title !== "—" && (
-                          <div className="italic text-muted-foreground">
-                            <HighlightText text={p.row.title} tokens={searchTokens} />
-                          </div>
-                        )}
-                        {p.row && p.row.bullets.length > 0 && (
-                          <ul className="list-disc pl-5 text-sm text-muted-foreground mt-1">
-                            {p.row.bullets.map((b, i) => (
-                              <li key={i}>
-                                <HighlightText text={b} tokens={searchTokens} />
-                              </li>
-                            ))}
-                          </ul>
-                        )}
-                      </div>
-                    ))}
-                  </div>
-                </div>
+                <PhaseOverview title={`Fases voor ${lvl}`} phases={phasesForLevel} tokens={searchTokens} />
               )}
 
               <div className="mb-6">

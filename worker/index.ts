@@ -89,7 +89,14 @@ async function assertGoalExists(db: D1Database, goalId: string) {
 
 type Row = Record<string, unknown>;
 
-const phaseRow = (r: Row) => ({ ...r, bullets: parseList(r.bullets), examples: parseList(r.examples) });
+const phaseRow = (r: Row) => ({
+  ...r,
+  bullets: parseList(r.bullets),
+  examples: parseList(r.examples),
+  subgoals: parseList(r.subgoals),
+});
+
+const goalRow = (r: Row) => ({ ...r, remarks: parseList(r.remarks) });
 
 const detailRow = (r: Row) => ({
   ...r,
@@ -195,7 +202,7 @@ async function handleApi(request: Request, env: Env, url: URL): Promise<Response
     ]);
     return json({
       domains: domains.results,
-      goals: goals.results,
+      goals: goals.results.map(goalRow),
       phase_content: phases.results.map(phaseRow),
       offerings: offerings.results.map((r) => ({
         goal_id: r.goal_id,

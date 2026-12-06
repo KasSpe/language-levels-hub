@@ -4,6 +4,7 @@ import { ChevronDown, ChevronRight, Pencil, ExternalLink } from "lucide-react";
 import { useGrammarData, type LevelKey, type PhaseKey, type PhaseContentRow } from "@/hooks/useGrammarData";
 import { getPhaseLabel, levels as allLevels } from "@/data/phaseLabels";
 import PhaseEditDialog from "./PhaseEditDialog";
+import { emptyPhaseNote, hasTableContent } from "@/lib/subgoals";
 
 interface Props {
   editable?: boolean;
@@ -36,7 +37,8 @@ const PhaseList = ({
       {phaseKeys.map((pk) => {
         const p = { key: pk, label: getPhaseLabel(pk, level) };
         const row = phasesMap.get(`${goalId}|${level}|${p.key}`);
-        const hasContent = row && (row.title || row.bullets.length > 0);
+        const hasContent = hasTableContent(row);
+        const note = hasContent ? null : emptyPhaseNote(row);
         return (
           <div key={p.key} className="group">
             <div className="flex items-start gap-2">
@@ -52,7 +54,10 @@ const PhaseList = ({
                     ))}
                   </ul>
                 )}
-                {!hasContent && !editable && (
+                {!hasContent && note && (
+                  <div className="text-xs italic text-muted-foreground/70">{note}</div>
+                )}
+                {!hasContent && !note && !editable && (
                   <div className="text-muted-foreground/60">—</div>
                 )}
               </div>

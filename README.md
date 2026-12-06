@@ -27,6 +27,10 @@ De eerste inrichting staat stap voor stap in [`docs/cloudflare-setup.md`](docs/c
 - **Structuur** (nieuwe tabel of kolom): nieuw bestand in `migrations/` met het
   volgende nummer, bv. `0003_nieuwe_kolom.sql`. Wordt bij de volgende deploy
   automatisch uitgevoerd. Pas nooit een bestaand migratiebestand aan.
+- **Leerlijn-Excel inlezen**: `python3 scripts/excel_leerlijn.py <leerlijn.xlsx> migrations/NNNN_leerlijn.sql`
+  maakt een migratie met de info per subdoel (start/inoefening/verdieping, impliciet,
+  woordenlijst) en de opmerkingen. Titels en bullets in de tabel blijven ongemoeid.
+  Het Excel-bestand zelf staat niet in de repo.
 - **Back-up**: `npm run db:backup` schrijft de huidige inhoud naar
   `data/backup.sql` (vraagt `npx wrangler login`). D1 bewaart daarnaast zelf
   7 dagen geschiedenis (Time Travel).

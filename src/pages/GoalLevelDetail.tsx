@@ -13,6 +13,8 @@ import { getPhaseLabel } from "@/data/phaseLabels";
 import { GoalNavSidebar } from "@/components/GoalNavSidebar";
 import { HighlightText, matchesTokens, useSearchTokens } from "@/components/SearchHighlight";
 import { SearchSuggestInput } from "@/components/SearchSuggestInput";
+import { PhaseOverview, GoalRemarks } from "@/components/PhaseOverview";
+import { hasPhaseInfo, isNotSeparateOnLevel, subgoalTexts } from "@/lib/subgoals";
 import { OfferingTypeBadge } from "@/components/OfferingTypeBadge";
 import { useMemo } from "react";
 
@@ -77,7 +79,7 @@ const GoalLevelDetail = () => {
     if (grammar && goalId && level) {
       phaseKeys.forEach((key) => {
         const row = grammar.phases.get(`${goalId}|${level}|${key}`);
-        if (row) texts.push(row.title, ...row.bullets);
+        if (row) texts.push(row.title, ...row.bullets, ...subgoalTexts(row.subgoals));
       });
     }
     return texts;
@@ -113,7 +115,8 @@ const GoalLevelDetail = () => {
 
   const phasesForLevel = phaseKeys
     .map((key) => ({ key, label: getPhaseLabel(key, level as LevelKey), row: grammar.phases.get(`${goalId}|${level}|${key}`) }))
-    .filter((p) => p.row && (p.row.title || p.row.bullets.length > 0));
+    .filter((p) => hasPhaseInfo(p.row));
+  const notSeparate = isNotSeparateOnLevel(phaseKeys.map((key) => grammar.phases.get(`${goalId}|${level}|${key}`)));
 
   const d = editing ? draft! : detail!;
 
@@ -152,38 +155,15 @@ const GoalLevelDetail = () => {
 
         <SearchSuggestInput value={searchQuery} onChange={setSearchQuery} corpus={searchCorpus} />
 
+        <GoalRemarks remarks={goal.remarks} />
+
               {phasesForLevel.length === 0 && !editing ? (
-                <div className="mb-6 rounded-lg border border-dashed border-border p-5 text-muted-foreground italic">Deze vaardigheid wordt niet behandeld op {level}.</div>
+                <div className="mb-6 rounded-lg border border-dashed border-border p-5 text-muted-foreground italic">{notSeparate ? `Op ${level} is dit geen apart doel meer.` : `Deze vaardigheid wordt niet behandeld op ${level}.`}</div>
               ) : (<>
         {!editing && <OfferingTypeBadge offering={detail ?? undefined} />}
         {/* Fases overzicht */}
         {phasesForLevel.length > 0 && (
-          <section className="mb-8 border border-border rounded-lg p-5 bg-muted/20">
-            <h2 className="font-semibold mb-3">Fases voor {level}</h2>
-            <div className="space-y-4">
-              {phasesForLevel.map((p) => (
-                <div key={p.key}>
-                  <div className="font-medium">
-                    <HighlightText text={p.label} tokens={searchTokens} />
-                  </div>
-                  {p.row?.title && p.row.title !== "—" && (
-                    <div className="italic text-muted-foreground">
-                      <HighlightText text={p.row.title} tokens={searchTokens} />
-                    </div>
-                  )}
-                  {p.row && p.row.bullets.length > 0 && (
-                    <ul className="list-disc pl-5 text-sm text-muted-foreground mt-1">
-                      {p.row.bullets.map((b, i) => (
-                        <li key={i}>
-                          <HighlightText text={b} tokens={searchTokens} />
-                        </li>
-                      ))}
-                    </ul>
-                  )}
-                </div>
-              ))}
-            </div>
-          </section>
+          <PhaseOverview title={`Fases voor ${level}`} phases={phasesForLevel} tokens={searchTokens} />
         )}
 
         {/* Uitleg */}

@@ -10,11 +10,28 @@ export interface DomainRow {
   sort_order: number;
 }
 
+export interface GoalRemark {
+  subdoel: string | null;
+  tekst: string;
+}
+
 export interface GoalRow {
   id: string;
   domain_id: string;
   name: string;
   sort_order: number;
+  remarks: GoalRemark[];
+}
+
+/** Status van een subdoel in een fase, zoals in de leerlijn-Excel. */
+export type SubgoalStatus = "start" | "inoefening" | "verdieping" | "impliciet" | "niet";
+
+export interface SubgoalInfo {
+  subdoel: string | null;
+  status: SubgoalStatus | null;
+  aanbod: "expliciet" | "impliciet" | null;
+  woordenlijst: boolean;
+  punten: string[];
 }
 
 export interface PhaseContentRow {
@@ -26,6 +43,7 @@ export interface PhaseContentRow {
   bullets: string[];
   examples: string[];
   weight: number | null;
+  subgoals: SubgoalInfo[];
 }
 
 export interface OfferingContextRow {
@@ -52,6 +70,7 @@ export const useGrammarData = () => {
           ...p,
           bullets: Array.isArray(p.bullets) ? p.bullets : [],
           examples: Array.isArray(p.examples) ? p.examples : [],
+          subgoals: Array.isArray(p.subgoals) ? p.subgoals : [],
         });
       });
 
@@ -67,7 +86,7 @@ export const useGrammarData = () => {
 
       return {
         domains: res.domains ?? [],
-        goals: res.goals ?? [],
+        goals: (res.goals ?? []).map((g) => ({ ...g, remarks: Array.isArray(g.remarks) ? g.remarks : [] })),
         phases: phasesByKey,
         offerings: offeringsByKey,
       };
