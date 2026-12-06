@@ -13,8 +13,7 @@
     {
       "binding": "DB",
       "database_name": "language-levels-hub",
-      // Vervang door het ID van je D1-database (Cloudflare dashboard → Storage & Databases → D1).
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "985ae285-5808-4468-a11b-7eb46c3477cb",
       "migrations_dir": "migrations"
     }
   ],
