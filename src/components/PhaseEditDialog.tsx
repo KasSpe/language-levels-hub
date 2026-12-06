@@ -4,7 +4,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
-import { supabase } from "@/integrations/supabase/client";
+import { apiPut } from "@/lib/api";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { toast } from "sonner";
 import type { PhaseContentRow, LevelKey, PhaseKey } from "@/hooks/useGrammarData";
@@ -47,10 +47,7 @@ const PhaseEditDialog = ({ open, onOpenChange, goalId, goalName, level, phase, e
         examples: examples.split("\n").map((s) => s.trim()).filter(Boolean),
         weight: weight ? parseInt(weight, 10) : null,
       };
-      const { error } = await supabase
-        .from("phase_content")
-        .upsert(payload, { onConflict: "goal_id,level,phase" });
-      if (error) throw error;
+      await apiPut("/api/admin/phase-content", payload);
     },
     onSuccess: () => {
       qc.invalidateQueries({ queryKey: ["grammar-data"] });

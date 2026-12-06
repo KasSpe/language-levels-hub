@@ -10,6 +10,10 @@ export default defineConfig(() => ({
     hmr: {
       overlay: false,
     },
+    // Tijdens `npm run dev` gaan API-verzoeken naar `npm run dev:api` (Wrangler).
+    proxy: {
+      "/api": "http://localhost:8787",
+    },
   },
   plugins: [react()],
   resolve: {

@@ -5,40 +5,43 @@ met uitleg, voorbeelden, oefeningen en contexten per doel.
 
 ## Opbouw
 
-- **Frontend**: React + Vite + TypeScript + Tailwind (shadcn/ui), in `src/`.
-- **Database en login**: Supabase. De verbinding staat in `.env`
-  (`VITE_SUPABASE_URL` en `VITE_SUPABASE_PUBLISHABLE_KEY`); die sleutel is
-  publiek, de beveiliging zit in de Row Level Security-regels van de database.
-- **Hosting**: Vercel, gekoppeld aan deze repo. Elke push naar `main` wordt
-  automatisch online gezet.
+Alles draait op **Cloudflare**:
 
-## Database
+- **Website**: React + Vite + TypeScript + Tailwind (shadcn/ui), in `src/`.
+  Wordt gebouwd naar `dist/` en geserveerd door een Cloudflare Worker.
+- **API**: `worker/index.ts`, op `/api/*`. Publieke routes lezen; routes onder
+  `/api/admin/*` schrijven en zijn alleen voor beheerders.
+- **Database**: Cloudflare D1 (SQLite). Structuur en startinhoud in `migrations/`.
+- **Inloggen (beheer)**: Cloudflare Access schermt `/admin` en `/api/admin/*` af.
+  De Worker controleert zelf ook het Access-token en het e-mailadres
+  (`worker/access.ts`). Instellingen in `wrangler.jsonc` onder `vars`.
+- **Online zetten**: Cloudflare Workers Builds is gekoppeld aan deze repo. Bij elke
+  push naar de productiebranch draait `npm run build` en daarna `npm run deploy`
+  (eerst nieuwe databasemigraties, dan de Worker).
 
-| Map / bestand | Inhoud |
-|---|---|
-| `supabase/migrations/` | structuur van de database, in volgorde |
-| `drizzle/migrations/` | één extra kolom (`offering`) |
-| `supabase/setup/1-structuur.sql` | alle structuur samen, om een nieuw project op te zetten |
-| `supabase/setup/2-inhoud.sql` | alle inhoud, om na de structuur te laden |
-| `supabase/data/` | inhoud als CSV (back-up) — zie de README daar |
+De eerste inrichting staat stap voor stap in [`docs/cloudflare-setup.md`](docs/cloudflare-setup.md).
 
-Een nieuwe database opzetten: voer in de SQL Editor van Supabase eerst
-`1-structuur.sql` uit, daarna in een nieuwe query `2-inhoud.sql`.
+## Database aanpassen
 
-Een wijziging aan de structuur (nieuwe tabel of kolom) zet je als nieuw bestand
-in `supabase/migrations/` (naam begint met datum en tijd, bv.
-`20261206120000_nieuwe_kolom.sql`) en voer je daarna uit in de SQL Editor.
-
-## Beheer
-
-Inloggen kan op `/auth`. Een account met de rol `admin` in de tabel
-`user_roles` kan doelen en inhoud aanpassen via de site zelf.
+- **Inhoud** (uitleg, oefeningen, fases): via de beheerpagina's van de site.
+- **Structuur** (nieuwe tabel of kolom): nieuw bestand in `migrations/` met het
+  volgende nummer, bv. `0003_nieuwe_kolom.sql`. Wordt bij de volgende deploy
+  automatisch uitgevoerd. Pas nooit een bestaand migratiebestand aan.
+- **Back-up**: `npm run db:backup` schrijft de huidige inhoud naar
+  `data/backup.sql` (vraagt `npx wrangler login`). D1 bewaart daarnaast zelf
+  7 dagen geschiedenis (Time Travel).
 
 ## Lokaal draaien
 
 ```sh
 npm install
-npm run dev     # ontwikkelserver op http://localhost:8080
-npm run build   # productiebuild
-npm test        # tests
+echo 'DEV_ADMIN_EMAIL=jij@voorbeeld.be' > .dev.vars   # optioneel: lokaal als beheerder
+npm run cf:preview   # bouwt de site en start site + API + lokale database op http://localhost:8787
 ```
+
+Voor ontwikkelen met automatisch herladen: `npm run dev:api` in één terminal en
+`npm run dev` in een tweede (http://localhost:8080).
+
+`.dev.vars` staat in `.gitignore` en werkt alleen op localhost.
+
+Overige scripts: `npm test`, `npm run typecheck`, `npm run lint`.
