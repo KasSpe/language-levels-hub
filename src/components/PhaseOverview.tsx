@@ -1,6 +1,6 @@
 import type { PhaseContentRow, PhaseKey, SubgoalInfo } from "@/hooks/useGrammarData";
 import { HighlightText } from "@/components/SearchHighlight";
-import { statusClass, statusLabel } from "@/lib/subgoals";
+import { phaseColors, statusClass, statusLabel } from "@/lib/subgoals";
 
 export interface PhaseEntry {
   key: PhaseKey;
@@ -12,6 +12,33 @@ const Badge = ({ className, children }: { className: string; children: React.Rea
   <span className={`inline-flex items-center rounded border px-1.5 py-0.5 text-xs font-medium ${className}`}>{children}</span>
 );
 
+const Dot = ({ className, title }: { className: string; title: string }) => (
+  <span className={`inline-block h-3 w-3 rounded-full ${className}`} title={title} aria-label={title} role="img" />
+);
+
+/** Gekleurde bolletjes voor de soorten aanbod in een fase. */
+const PhaseDots = ({ subs }: { subs: SubgoalInfo[] }) => {
+  const present = phaseColors.filter((c) => subs.some((s) => s.status === c.status));
+  if (present.length === 0) return null;
+  return (
+    <span className="inline-flex items-center gap-1 mr-2 align-middle">
+      {present.map((c) => (
+        <Dot key={c.status} className={c.dot} title={c.label} />
+      ))}
+    </span>
+  );
+};
+
+const ColorLegend = () => (
+  <div className="flex flex-wrap gap-x-4 gap-y-1 mb-4 text-xs text-muted-foreground">
+    {phaseColors.map((c) => (
+      <span key={c.status} className="inline-flex items-center gap-1.5">
+        <Dot className={c.dot} title={c.label} /> {c.label}
+      </span>
+    ))}
+  </div>
+);
+
 const SubgoalLine = ({ s, tokens }: { s: SubgoalInfo; tokens: string[] }) => (
   <li className="py-1">
     <div className="flex flex-wrap items-center gap-1.5">
@@ -20,7 +47,14 @@ const SubgoalLine = ({ s, tokens }: { s: SubgoalInfo; tokens: string[] }) => (
           <HighlightText text={s.subdoel} tokens={tokens} />
         </span>
       )}
-      {s.status && <Badge className={statusClass[s.status]}>{statusLabel[s.status]}</Badge>}
+      {s.status && (
+        <Badge className={statusClass[s.status]}>
+          {phaseColors.find((c) => c.status === s.status) && (
+            <span className={`mr-1 inline-block h-2 w-2 rounded-full ${phaseColors.find((c) => c.status === s.status)!.dot}`} />
+          )}
+          {statusLabel[s.status]}
+        </Badge>
+      )}
       {s.aanbod === "impliciet" && s.status !== "impliciet" && (
         <Badge className="bg-background text-muted-foreground border-border">impliciet</Badge>
       )}
@@ -41,13 +75,15 @@ const SubgoalLine = ({ s, tokens }: { s: SubgoalInfo; tokens: string[] }) => (
 /** Fases van één niveau, met per subdoel de status, het aanbod en de inhoud. */
 export const PhaseOverview = ({ title, phases, tokens }: { title: string; phases: PhaseEntry[]; tokens: string[] }) => (
   <section className="mb-8 border border-border rounded-lg p-5 bg-muted/20">
-    <h2 className="font-semibold mb-3">{title}</h2>
+    <h2 className="font-semibold mb-2">{title}</h2>
+    {phases.some((p) => p.row?.subgoals.some((s) => phaseColors.some((c) => c.status === s.status))) && <ColorLegend />}
     <div className="space-y-5">
       {phases.map((p) => {
         const subs = p.row?.subgoals.filter((s) => s.status !== "niet") ?? [];
         return (
           <div key={p.key}>
             <div className="font-medium">
+              <PhaseDots subs={subs} />
               <HighlightText text={p.label} tokens={tokens} />
             </div>
             {subs.length > 0 ? (
@@ -81,9 +117,9 @@ export const PhaseOverview = ({ title, phases, tokens }: { title: string; phases
     <details className="mt-5 text-sm text-muted-foreground">
       <summary className="cursor-pointer select-none hover:text-foreground">Wat betekenen de labels?</summary>
       <ul className="mt-2 space-y-1 pl-1">
-        <li><strong>🚩 Start</strong>: eerste expliciete aanbod van dit (sub)doel in deze fase.</li>
-        <li><strong>🔄 Inoefening</strong>: verdere inoefening en automatisering van wat eerder geïntroduceerd is.</li>
-        <li><strong>⬆ Verdieping</strong>: uitbreiding, complexere vormen of rijkere context.</li>
+        <li><strong>🚩 Start</strong> (oranje, nieuwe materie): eerste expliciete aanbod van dit (sub)doel in deze fase.</li>
+        <li><strong>🔄 Inoefening</strong> (groen, inoefenen): verdere inoefening en automatisering van wat eerder geïntroduceerd is.</li>
+        <li><strong>⬆ Verdieping</strong> (blauw, afronden): uitbreiding, complexere vormen of rijkere context.</li>
         <li><strong>Impliciet</strong>: de leerling komt het tegen, maar het wordt nog niet expliciet uitgelegd of geëvalueerd. Zonder dit label wordt het expliciet aangeboden.</li>
         <li><strong>📋 woordenlijst</strong>: bij dit subdoel hoort op dit niveau een (uitgebreide) woordenlijst.</li>
       </ul>
