@@ -17,7 +17,7 @@ const Dot = ({ className, title }: { className: string; title: string }) => (
 );
 
 /** Gekleurde bolletjes voor de soorten aanbod in een fase. */
-export const PhaseDots = ({ subs }: { subs: SubgoalInfo[] }) => {
+const PhaseDots = ({ subs }: { subs: SubgoalInfo[] }) => {
   const present = phaseColors.filter((c) => subs.some((s) => s.status === c.status));
   if (present.length === 0) return null;
   return (
@@ -107,17 +107,6 @@ export const PhaseOverview = ({ title, phases, tokens }: { title: string; phases
                       </li>
                     ))}
                   </ul>
-                )}
-                {p.row && p.row.examples.length > 0 && (
-                  <div className="mt-1 text-sm text-muted-foreground">
-                    <span className="font-medium text-foreground/80">Voorbeelden: </span>
-                    {p.row.examples.map((ex, i) => (
-                      <span key={i}>
-                        {i > 0 && " · "}
-                        <HighlightText text={ex} tokens={tokens} />
-                      </span>
-                    ))}
-                  </div>
                 )}
               </>
             )}
