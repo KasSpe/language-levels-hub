@@ -5,6 +5,7 @@ import { useGrammarData, type LevelKey, type PhaseKey, type PhaseContentRow } fr
 import { getShortPhaseLabel, levels as allLevels } from "@/data/phaseLabels";
 import PhaseEditDialog from "./PhaseEditDialog";
 import { emptyPhaseNote, hasTableContent } from "@/lib/subgoals";
+import { PhaseDots } from "./PhaseOverview";
 
 interface Props {
   editable?: boolean;
@@ -43,11 +44,17 @@ const PhaseList = ({
           <div key={p.key} className="group">
             <div className="flex items-start gap-2">
               <div className="flex-1">
-                <div className="font-medium text-foreground">{p.label}</div>
-                {row?.title && row.title !== "—" && (
-                  <div className="text-muted-foreground italic">{row.title}</div>
-                )}
-                {row && row.bullets.length > 0 && (
+                {/* Publiek: per fase één korte regel; de details staan op de detailpagina. */}
+                <div className="leading-snug">
+                  <span className="font-medium text-foreground mr-1.5">{p.label}</span>
+                  {row && <PhaseDots subs={row.subgoals} />}
+                  {row?.title && row.title !== "—" ? (
+                    <span className="text-muted-foreground italic">{row.title}</span>
+                  ) : (
+                    hasContent && <span className="text-xs italic text-muted-foreground/70">zie Meer uitleg</span>
+                  )}
+                </div>
+                {editable && row && row.bullets.length > 0 && (
                   <ul className="list-disc pl-5 text-muted-foreground mt-1">
                     {row.bullets.map((b, i) => (
                       <li key={i} className="[overflow-wrap:anywhere]">{b}</li>
@@ -185,10 +192,7 @@ const GrammarTable = ({ editable = false }: Props) => {
         {/* Rows */}
         {domains.map((domain) => {
           const isTreated = (goalId: string, lvl: LevelKey) =>
-            phaseKeys.some((pk) => {
-              const r = phasesMap.get(`${goalId}|${lvl}|${pk}`);
-              return !!r && (!!(r.title && r.title !== "—") || r.bullets.length > 0);
-            });
+            phaseKeys.some((pk) => hasTableContent(phasesMap.get(`${goalId}|${lvl}|${pk}`)));
           const domainGoals = goals.filter(
             (g) => g.domain_id === domain.id && (!isZoomed || editable || isTreated(g.id, activeColumn!))
           );
