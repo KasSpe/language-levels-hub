@@ -1,73 +1,47 @@
-# Welcome to your Lovable project
+# Language Levels Hub
 
-## Project info
+Overzicht van grammaticadoelen Nederlands per niveau (ALFA, A1, A2, B1) en fase,
+met uitleg, voorbeelden, oefeningen en contexten per doel.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## Opbouw
 
-## How can I edit this code?
+Alles draait op **Cloudflare**:
 
-There are several ways of editing your application.
+- **Website**: React + Vite + TypeScript + Tailwind (shadcn/ui), in `src/`.
+  Wordt gebouwd naar `dist/` en geserveerd door een Cloudflare Worker.
+- **API**: `worker/index.ts`, op `/api/*`. Publieke routes lezen; routes onder
+  `/api/admin/*` schrijven en zijn alleen voor beheerders.
+- **Database**: Cloudflare D1 (SQLite). Structuur en startinhoud in `migrations/`.
+- **Inloggen (beheer)**: Cloudflare Access schermt `/admin` en `/api/admin/*` af.
+  De Worker controleert zelf ook het Access-token en het e-mailadres
+  (`worker/access.ts`). Instellingen in `wrangler.jsonc` onder `vars`.
+- **Online zetten**: Cloudflare Workers Builds is gekoppeld aan deze repo. Bij elke
+  push naar de productiebranch draait `npm run build` en daarna `npm run deploy`
+  (eerst nieuwe databasemigraties, dan de Worker).
 
-**Use Lovable**
+De eerste inrichting staat stap voor stap in [`docs/cloudflare-setup.md`](docs/cloudflare-setup.md).
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## Database aanpassen
 
-Changes made via Lovable will be committed automatically to this repo.
+- **Inhoud** (uitleg, oefeningen, fases): via de beheerpagina's van de site.
+- **Structuur** (nieuwe tabel of kolom): nieuw bestand in `migrations/` met het
+  volgende nummer, bv. `0003_nieuwe_kolom.sql`. Wordt bij de volgende deploy
+  automatisch uitgevoerd. Pas nooit een bestaand migratiebestand aan.
+- **Back-up**: `npm run db:backup` schrijft de huidige inhoud naar
+  `data/backup.sql` (vraagt `npx wrangler login`). D1 bewaart daarnaast zelf
+  7 dagen geschiedenis (Time Travel).
 
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+## Lokaal draaien
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+npm install
+echo 'DEV_ADMIN_EMAIL=jij@voorbeeld.be' > .dev.vars   # optioneel: lokaal als beheerder
+npm run cf:preview   # bouwt de site en start site + API + lokale database op http://localhost:8787
 ```
 
-**Edit a file directly in GitHub**
+Voor ontwikkelen met automatisch herladen: `npm run dev:api` in één terminal en
+`npm run dev` in een tweede (http://localhost:8080).
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+`.dev.vars` staat in `.gitignore` en werkt alleen op localhost.
 
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Overige scripts: `npm test`, `npm run typecheck`, `npm run lint`.

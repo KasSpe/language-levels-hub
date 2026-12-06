@@ -1,5 +1,5 @@
 import { useQuery } from "@tanstack/react-query";
-import { supabase } from "@/integrations/supabase/client";
+import { apiGet } from "@/lib/api";
 
 export type LevelKey = "ALFA" | "A1" | "A2" | "B1";
 export type PhaseKey = "fase1" | "fase2" | "fase3";
@@ -39,19 +39,15 @@ export const useGrammarData = () => {
   return useQuery({
     queryKey: ["grammar-data"],
     queryFn: async () => {
-      const [domainsRes, goalsRes, phasesRes, detailsRes] = await Promise.all([
-        supabase.from("domains").select("*").order("sort_order"),
-        supabase.from("goals").select("*").order("sort_order"),
-        supabase.from("phase_content").select("*"),
-        supabase.from("goal_level_detail").select("goal_id, level, explicit_contexts, implicit_contexts"),
-      ]);
-      if (domainsRes.error) throw domainsRes.error;
-      if (goalsRes.error) throw goalsRes.error;
-      if (phasesRes.error) throw phasesRes.error;
-      if (detailsRes.error) throw detailsRes.error;
+      const res = await apiGet<{
+        domains: DomainRow[];
+        goals: GoalRow[];
+        phase_content: any[];
+        offerings: any[];
+      }>("/api/grammar");
 
       const phasesByKey = new Map<string, PhaseContentRow>();
-      (phasesRes.data ?? []).forEach((p: any) => {
+      (res.phase_content ?? []).forEach((p: any) => {
         phasesByKey.set(`${p.goal_id}|${p.level}|${p.phase}`, {
           ...p,
           bullets: Array.isArray(p.bullets) ? p.bullets : [],
@@ -60,7 +56,7 @@ export const useGrammarData = () => {
       });
 
       const offeringsByKey = new Map<string, OfferingContextRow>();
-      (detailsRes.data ?? []).forEach((d: any) => {
+      (res.offerings ?? []).forEach((d: any) => {
         offeringsByKey.set(`${d.goal_id}|${d.level}`, {
           goal_id: d.goal_id,
           level: d.level,
@@ -70,8 +66,8 @@ export const useGrammarData = () => {
       });
 
       return {
-        domains: (domainsRes.data ?? []) as DomainRow[],
-        goals: (goalsRes.data ?? []) as GoalRow[],
+        domains: res.domains ?? [],
+        goals: res.goals ?? [],
         phases: phasesByKey,
         offerings: offeringsByKey,
       };

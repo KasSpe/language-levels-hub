@@ -2,7 +2,7 @@ import { Link, useParams } from "react-router-dom";
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
 import { useState } from "react";
 import { ArrowLeft, Pencil, Save, X, Plus, Trash2 } from "lucide-react";
-import { supabase } from "@/integrations/supabase/client";
+import { apiGet, apiPut } from "@/lib/api";
 import { useAuth } from "@/hooks/useAuth";
 import { useGrammarData, type LevelKey, type PhaseKey } from "@/hooks/useGrammarData";
 import { Button } from "@/components/ui/button";
@@ -53,11 +53,7 @@ const GoalDetail = () => {
     queryKey: ["goal-details", goalId],
     enabled: !!goalId,
     queryFn: async (): Promise<Record<string, Detail>> => {
-      const { data, error } = await supabase
-        .from("goal_level_detail")
-        .select("*")
-        .eq("goal_id", goalId!);
-      if (error) throw error;
+      const data = await apiGet<any[]>(`/api/goal-details/${encodeURIComponent(goalId!)}`);
       const map: Record<string, Detail> = {};
       levels.forEach((lvl) => (map[lvl] = emptyDetail(goalId!, lvl)));
       (data ?? []).forEach((row: any) => {
@@ -100,10 +96,7 @@ const GoalDetail = () => {
 
   const save = useMutation({
     mutationFn: async (d: Detail) => {
-      const { error } = await supabase
-        .from("goal_level_detail")
-        .upsert(d, { onConflict: "goal_id,level" });
-      if (error) throw error;
+      await apiPut("/api/admin/goal-level-detail", d);
     },
     onSuccess: () => {
       toast.success("Opgeslagen");
