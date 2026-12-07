@@ -21,7 +21,7 @@
     // Cloudflare Access (Zero Trust). Geen geheimen: deze waarden zijn niet gevoelig.
     "ACCESS_TEAM_DOMAIN": "damp-bonus-cd56.cloudflareaccess.com",
     "ACCESS_AUD": "23544992c4add8320052490b8553784fbc59941d8073b4063021b73d0eff9ec7",
-    "ADMIN_EMAILS": "kasper.speltincx@telenet.be"
+    "ADMIN_EMAILS": "kasper.speltincx@telenet.be,kasper.speltincx@so.antwerpen.be"
   },
   "observability": { "enabled": true }
 }
