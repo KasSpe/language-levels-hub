@@ -10,6 +10,13 @@ export interface DomainRow {
   sort_order: number;
 }
 
+export interface WordListRef {
+  id: string;
+  goal_id: string;
+  level: LevelKey;
+  title: string;
+}
+
 export interface GoalRemark {
   subdoel: string | null;
   tekst: string;
@@ -62,6 +69,7 @@ export const useGrammarData = () => {
         goals: GoalRow[];
         phase_content: any[];
         offerings: any[];
+        word_lists?: WordListRef[];
       }>("/api/grammar");
 
       const phasesByKey = new Map<string, PhaseContentRow>();
@@ -84,11 +92,14 @@ export const useGrammarData = () => {
         });
       });
 
+      const wordListsByKey = new Map<string, WordListRef>();
+      (res.word_lists ?? []).forEach((w) => wordListsByKey.set(`${w.goal_id}|${w.level}`, w));
       return {
         domains: res.domains ?? [],
         goals: (res.goals ?? []).map((g) => ({ ...g, remarks: Array.isArray(g.remarks) ? g.remarks : [] })),
         phases: phasesByKey,
         offerings: offeringsByKey,
+        wordLists: wordListsByKey,
       };
     },
   });

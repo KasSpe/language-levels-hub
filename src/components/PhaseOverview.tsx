@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import type { PhaseContentRow, PhaseKey, SubgoalInfo } from "@/hooks/useGrammarData";
 import { HighlightText } from "@/components/SearchHighlight";
 import { phaseColors, statusClass, statusLabel } from "@/lib/subgoals";
@@ -39,7 +40,7 @@ const ColorLegend = () => (
   </div>
 );
 
-const SubgoalLine = ({ s, tokens }: { s: SubgoalInfo; tokens: string[] }) => (
+const SubgoalLine = ({ s, tokens, wordListId }: { s: SubgoalInfo; tokens: string[]; wordListId?: string }) => (
   <li className="py-1">
     <div className="flex flex-wrap items-center gap-1.5">
       {s.subdoel && (
@@ -58,7 +59,14 @@ const SubgoalLine = ({ s, tokens }: { s: SubgoalInfo; tokens: string[] }) => (
       {s.aanbod === "impliciet" && s.status !== "impliciet" && (
         <Badge className="bg-background text-muted-foreground border-border">impliciet</Badge>
       )}
-      {s.woordenlijst && <Badge className="bg-emerald-50 text-emerald-900 border-emerald-200">📋 woordenlijst</Badge>}
+      {s.woordenlijst &&
+        (wordListId ? (
+          <Link to={`/woordenlijst/${wordListId}`} className="hover:opacity-80">
+            <Badge className="bg-emerald-50 text-emerald-900 border-emerald-200 underline underline-offset-2">📋 woordenlijst</Badge>
+          </Link>
+        ) : (
+          <Badge className="bg-emerald-50 text-emerald-900 border-emerald-200">📋 woordenlijst</Badge>
+        ))}
     </div>
     {s.punten.length > 0 && (
       <ul className="list-disc pl-5 text-sm text-muted-foreground mt-1">
@@ -73,7 +81,17 @@ const SubgoalLine = ({ s, tokens }: { s: SubgoalInfo; tokens: string[] }) => (
 );
 
 /** Fases van één niveau, met per subdoel de status, het aanbod en de inhoud. */
-export const PhaseOverview = ({ title, phases, tokens }: { title: string; phases: PhaseEntry[]; tokens: string[] }) => (
+export const PhaseOverview = ({
+  title,
+  phases,
+  tokens,
+  wordListId,
+}: {
+  title: string;
+  phases: PhaseEntry[];
+  tokens: string[];
+  wordListId?: string;
+}) => (
   <section className="mb-8 border border-border rounded-lg p-5 bg-muted/20">
     <h2 className="font-semibold mb-2">{title}</h2>
     {phases.some((p) => p.row?.subgoals.some((s) => phaseColors.some((c) => c.status === s.status))) && <ColorLegend />}
@@ -89,7 +107,7 @@ export const PhaseOverview = ({ title, phases, tokens }: { title: string; phases
             {subs.length > 0 ? (
               <ul className="mt-1 divide-y divide-border/60">
                 {subs.map((s, i) => (
-                  <SubgoalLine key={i} s={s} tokens={tokens} />
+                  <SubgoalLine key={i} s={s} tokens={tokens} wordListId={wordListId} />
                 ))}
               </ul>
             ) : (
