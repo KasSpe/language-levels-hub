@@ -5,6 +5,8 @@ import { ArrowLeft, Pencil } from "lucide-react";
 import { toast } from "sonner";
 import { apiGet, apiPut } from "@/lib/api";
 import { useAuth } from "@/hooks/useAuth";
+import type { WordListSummary } from "./WordLists";
+import { levels } from "@/data/phaseLabels";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -97,6 +99,12 @@ const WordList = () => {
     enabled: !!id,
   });
 
+  const { data: allLists } = useQuery({
+    queryKey: ["word-lists"],
+    queryFn: () => apiGet<WordListSummary[]>("/api/word-lists"),
+  });
+  const siblings = (allLists ?? []).filter((w) => list && w.goal_id === list.goal_id);
+
   if (isLoading) return <div className="p-8 text-muted-foreground">Laden…</div>;
   if (error || !list) {
     return (
@@ -125,6 +133,20 @@ const WordList = () => {
             </Button>
           )}
         </div>
+        {siblings.length > 1 && (
+          <div className="mb-4 flex flex-wrap items-center gap-2">
+            <span className="text-sm text-muted-foreground">Niveau:</span>
+            {levels.map((l) => {
+              const w = siblings.find((s) => s.level === l);
+              if (!w) return null;
+              return (
+                <Button key={l} asChild size="sm" variant={l === list.level ? "default" : "outline"}>
+                  <Link to={`/woordenlijst/${w.id}`}>{l}</Link>
+                </Button>
+              );
+            })}
+          </div>
+        )}
         {list.intro && <p className="mb-6 text-muted-foreground whitespace-pre-line">{list.intro}</p>}
 
         {list.scope.length > 0 && (
