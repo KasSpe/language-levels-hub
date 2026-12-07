@@ -18,7 +18,7 @@ const Dot = ({ className, title }: { className: string; title: string }) => (
 );
 
 /** Gekleurde bolletjes voor de soorten aanbod in een fase. */
-const PhaseDots = ({ subs }: { subs: SubgoalInfo[] }) => {
+export const PhaseDots = ({ subs }: { subs: SubgoalInfo[] }) => {
   const present = phaseColors.filter((c) => subs.some((s) => s.status === c.status));
   if (present.length === 0) return null;
   return (

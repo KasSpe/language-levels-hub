@@ -7,11 +7,13 @@
 //   GET  /api/goal-details/:goalId/:level   uitleg/oefeningen voor één niveau
 //   GET  /api/word-lists                    alle woordenlijsten (zonder woorden)
 //   GET  /api/word-lists/:id                één woordenlijst
+//   GET  /api/learning-paths/:level         leerlijn (geordende stappen) van een niveau
 // Beheer (achter Cloudflare Access, zie access.ts):
 //   GET  /api/admin/me                      wie is ingelogd
 //   PUT  /api/admin/phase-content           fase-inhoud opslaan
 //   PUT  /api/admin/goal-level-detail       uitleg/oefeningen opslaan
 //   PUT  /api/admin/word-lists/:id          woordenlijst opslaan (titel, intro, woorden)
+//   PUT  /api/admin/learning-paths/:level   leerlijn van een niveau opslaan
 
 import { getAdminEmail, type AccessEnv } from "./access";
 
@@ -71,6 +73,34 @@ function asLevel(v: unknown): (typeof LEVELS)[number] {
 function asPhase(v: unknown): (typeof PHASES)[number] {
   if (!PHASES.includes(v as never)) throw new HttpError(400, `Ongeldige fase: ${String(v)}`);
   return v as (typeof PHASES)[number];
+}
+
+interface PathStep {
+  id: string;
+  title: string | null;
+  contexts: string[];
+  items: string[];
+}
+
+function asSteps(v: unknown): PathStep[] {
+  if (!Array.isArray(v)) throw new HttpError(400, "steps moet een lijst zijn");
+  if (v.length > 500) throw new HttpError(400, "Te veel stappen");
+  const seen = new Set<string>();
+  return v.map((raw, i) => {
+    if (!raw || typeof raw !== "object") throw new HttpError(400, `Stap ${i + 1} is ongeldig`);
+    const s = raw as Record<string, unknown>;
+    const id = asOptionalString(s.id, "id");
+    if (!id || id.length > 64) throw new HttpError(400, `Stap ${i + 1} heeft geen geldige id`);
+    const title = asOptionalString(s.title, "title")?.trim() || null;
+    const contexts = asStringList(s.contexts, "contexts").map((c) => c.trim()).filter(Boolean);
+    const items = asStringList(s.items, "items");
+    for (const it of items) {
+      if (!/^[a-z0-9-]+\|fase[123]$/.test(it)) throw new HttpError(400, `Ongeldig onderdeel: ${it}`);
+      if (seen.has(it)) throw new HttpError(400, `Onderdeel staat dubbel: ${it}`);
+      seen.add(it);
+    }
+    return { id, title, contexts, items };
+  });
 }
 
 async function readBody(request: Request): Promise<Record<string, unknown>> {
@@ -193,6 +223,22 @@ async function handleApi(request: Request, env: Env, url: URL): Promise<Response
       return json(row ? detailRow(row) : null);
     }
 
+    const lp = path.match(/^\/api\/admin\/learning-paths\/([^/]+)$/);
+    if (lp && method === "PUT") {
+      const level = asLevel(decodeURIComponent(lp[1]));
+      const b = await readBody(request);
+      const steps = asSteps(b.steps);
+      const now = nowIso();
+      await db
+        .prepare(
+          `INSERT INTO learning_paths (level, steps, updated_at) VALUES (?, ?, ?)
+           ON CONFLICT (level) DO UPDATE SET steps = excluded.steps, updated_at = excluded.updated_at`,
+        )
+        .bind(level, JSON.stringify(steps), now)
+        .run();
+      return json({ level, steps, updated_at: now });
+    }
+
     const wl = path.match(/^\/api\/admin\/word-lists\/([^/]+)$/);
     if (wl && method === "PUT") {
       const id = decodeURIComponent(wl[1]);
@@ -245,6 +291,13 @@ async function handleApi(request: Request, env: Env, url: URL): Promise<Response
       )
       .all<Row>();
     return json(results);
+  }
+
+  const lpm = path.match(/^\/api\/learning-paths\/([^/]+)$/);
+  if (lpm) {
+    const level = asLevel(decodeURIComponent(lpm[1]));
+    const row = await db.prepare("SELECT * FROM learning_paths WHERE level = ?").bind(level).first<Row>();
+    return json({ level, steps: row ? parseList(row.steps) : [], updated_at: row?.updated_at ?? null });
   }
 
   const wlm = path.match(/^\/api\/word-lists\/([^/]+)$/);
