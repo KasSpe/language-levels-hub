@@ -163,7 +163,12 @@ const GoalLevelDetail = () => {
         {!editing && <OfferingTypeBadge offering={detail ?? undefined} />}
         {/* Fases overzicht */}
         {phasesForLevel.length > 0 && (
-          <PhaseOverview title={`Fases voor ${level}`} phases={phasesForLevel} tokens={searchTokens} />
+          <PhaseOverview
+            title={`Fases voor ${level}`}
+            phases={phasesForLevel}
+            tokens={searchTokens}
+            wordListId={grammar.wordLists.get(`${goalId}|${level}`)?.id}
+          />
         )}
 
         {/* Uitleg */}

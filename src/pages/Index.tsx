@@ -18,6 +18,9 @@ const Index = () => {
           <Button asChild variant="outline">
             <Link to="/volgorde">Fases ordenen</Link>
           </Button>
+          <Button asChild variant="outline">
+            <Link to="/woordenlijsten">Woordenlijsten</Link>
+          </Button>
           {isAdmin && (
             <Button asChild variant="outline">
               <Link to="/admin">Admin</Link>

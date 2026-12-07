@@ -5,10 +5,13 @@
 //   GET  /api/grammar                       alle domeinen, doelen, fase-inhoud en contexten
 //   GET  /api/goal-details/:goalId          uitleg/oefeningen voor alle niveaus van een doel
 //   GET  /api/goal-details/:goalId/:level   uitleg/oefeningen voor één niveau
+//   GET  /api/word-lists                    alle woordenlijsten (zonder woorden)
+//   GET  /api/word-lists/:id                één woordenlijst
 // Beheer (achter Cloudflare Access, zie access.ts):
 //   GET  /api/admin/me                      wie is ingelogd
 //   PUT  /api/admin/phase-content           fase-inhoud opslaan
 //   PUT  /api/admin/goal-level-detail       uitleg/oefeningen opslaan
+//   PUT  /api/admin/word-lists/:id          woordenlijst opslaan (titel, intro, woorden)
 
 import { getAdminEmail, type AccessEnv } from "./access";
 
@@ -97,6 +100,8 @@ const phaseRow = (r: Row) => ({
 });
 
 const goalRow = (r: Row) => ({ ...r, remarks: parseList(r.remarks) });
+
+const wordListRow = (r: Row) => ({ ...r, scope: parseList(r.scope), words: parseList(r.words) });
 
 const detailRow = (r: Row) => ({
   ...r,
@@ -188,17 +193,34 @@ async function handleApi(request: Request, env: Env, url: URL): Promise<Response
       return json(row ? detailRow(row) : null);
     }
 
+    const wl = path.match(/^\/api\/admin\/word-lists\/([^/]+)$/);
+    if (wl && method === "PUT") {
+      const id = decodeURIComponent(wl[1]);
+      const b = await readBody(request);
+      const title = asOptionalString(b.title, "title")?.trim();
+      if (!title) throw new HttpError(400, "Titel ontbreekt");
+      const intro = asOptionalString(b.intro, "intro");
+      const words = asStringList(b.words, "words").map((w) => w.trim()).filter(Boolean);
+      const row = await db
+        .prepare("UPDATE word_lists SET title = ?, intro = ?, words = ?, updated_at = ? WHERE id = ? RETURNING *")
+        .bind(title, intro, JSON.stringify(words), nowIso(), id)
+        .first<Row>();
+      if (!row) throw new HttpError(404, "Onbekende woordenlijst");
+      return json(wordListRow(row));
+    }
+
     throw new HttpError(404, "Onbekende beheerroute");
   }
 
   if (method !== "GET") throw new HttpError(405, "Methode niet toegestaan");
 
   if (path === "/api/grammar") {
-    const [domains, goals, phases, offerings] = await db.batch<Row>([
+    const [domains, goals, phases, offerings, wordLists] = await db.batch<Row>([
       db.prepare("SELECT * FROM domains ORDER BY sort_order"),
       db.prepare("SELECT * FROM goals ORDER BY sort_order"),
       db.prepare("SELECT * FROM phase_content"),
       db.prepare("SELECT goal_id, level, explicit_contexts, implicit_contexts FROM goal_level_detail"),
+      db.prepare("SELECT id, goal_id, level, title FROM word_lists"),
     ]);
     return json({
       domains: domains.results,
@@ -210,7 +232,26 @@ async function handleApi(request: Request, env: Env, url: URL): Promise<Response
         explicit_contexts: parseList(r.explicit_contexts),
         implicit_contexts: parseList(r.implicit_contexts),
       })),
+      word_lists: wordLists.results,
     });
+  }
+
+  if (path === "/api/word-lists") {
+    const { results } = await db
+      .prepare(
+        `SELECT w.id, w.goal_id, w.level, w.title, json_array_length(w.words) AS word_count
+         FROM word_lists w JOIN goals g ON g.id = w.goal_id
+         ORDER BY CASE w.level WHEN 'ALFA' THEN 0 WHEN 'A1' THEN 1 WHEN 'A2' THEN 2 ELSE 3 END, g.sort_order`,
+      )
+      .all<Row>();
+    return json(results);
+  }
+
+  const wlm = path.match(/^\/api\/word-lists\/([^/]+)$/);
+  if (wlm) {
+    const row = await db.prepare("SELECT * FROM word_lists WHERE id = ?").bind(decodeURIComponent(wlm[1])).first<Row>();
+    if (!row) throw new HttpError(404, "Woordenlijst niet gevonden");
+    return json(wordListRow(row));
   }
 
   const m = path.match(/^\/api\/goal-details\/([^/]+)(?:\/([^/]+))?$/);

@@ -188,7 +188,12 @@ const GoalDetail = () => {
 
               {!isEditing && <OfferingTypeBadge offering={detail} />}
               {phasesForLevel.length > 0 && (
-                <PhaseOverview title={`Fases voor ${lvl}`} phases={phasesForLevel} tokens={searchTokens} />
+                <PhaseOverview
+                  title={`Fases voor ${lvl}`}
+                  phases={phasesForLevel}
+                  tokens={searchTokens}
+                  wordListId={grammar.wordLists.get(`${goalId}|${lvl}`)?.id}
+                />
               )}
 
               <div className="mb-6">

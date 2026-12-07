@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { ChevronDown, ChevronRight, Pencil, ExternalLink } from "lucide-react";
-import { useGrammarData, type LevelKey, type PhaseKey, type PhaseContentRow } from "@/hooks/useGrammarData";
+import { useGrammarData, type LevelKey, type PhaseKey, type PhaseContentRow, type WordListRef } from "@/hooks/useGrammarData";
 import { getShortPhaseLabel, levels as allLevels } from "@/data/phaseLabels";
 import PhaseEditDialog from "./PhaseEditDialog";
 import { emptyPhaseNote, hasTableContent } from "@/lib/subgoals";
@@ -14,11 +14,27 @@ type ActiveColumn = LevelKey | null;
 const columns: LevelKey[] = allLevels;
 const phaseKeys: PhaseKey[] = ["fase1", "fase2", "fase3"];
 
+/** Toont een fasetitel; "woordenlijst" in de titel wordt een link naar de woordenlijstpagina. */
+const TitleWithWordList = ({ title, wordListId }: { title: string; wordListId?: string }) => {
+  const i = title.indexOf("woordenlijst");
+  if (!wordListId || i < 0) return <>{title}</>;
+  return (
+    <>
+      {title.slice(0, i)}
+      <Link to={`/woordenlijst/${wordListId}`} className="underline underline-offset-2 text-emerald-800 hover:text-emerald-950">
+        📋 woordenlijst
+      </Link>
+      {title.slice(i + "woordenlijst".length)}
+    </>
+  );
+};
+
 const PhaseList = ({
   goalId,
   goalName,
   level,
   phasesMap,
+  wordLists,
   editable,
   horizontal = false,
 }: {
@@ -26,6 +42,7 @@ const PhaseList = ({
   goalName: string;
   level: LevelKey;
   phasesMap: Map<string, PhaseContentRow>;
+  wordLists: Map<string, WordListRef>;
   editable: boolean;
   horizontal?: boolean;
 }) => {
@@ -45,7 +62,9 @@ const PhaseList = ({
               <div className="flex-1">
                 <div className="font-medium text-foreground">{p.label}</div>
                 {row?.title && row.title !== "—" && (
-                  <div className="text-muted-foreground italic">{row.title}</div>
+                  <div className="text-muted-foreground italic">
+                    <TitleWithWordList title={row.title} wordListId={wordLists.get(`${goalId}|${level}`)?.id} />
+                  </div>
                 )}
                 {row && row.bullets.length > 0 && (
                   <ul className="list-disc pl-5 text-muted-foreground mt-1">
@@ -102,7 +121,7 @@ const GrammarTable = ({ editable = false }: Props) => {
   if (error) return <div className="text-destructive">Fout bij laden van data.</div>;
   if (!data) return null;
 
-  const { domains, goals, phases: phasesMap, offerings } = data;
+  const { domains, goals, phases: phasesMap, offerings, wordLists } = data;
   const toggleDomain = (id: string) => {
     setOpenDomains((prev) => (prev.includes(id) ? prev.filter((i) => i !== id) : [...prev, id]));
   };
@@ -270,14 +289,14 @@ const GrammarTable = ({ editable = false }: Props) => {
                     {isZoomed ? (
                       <div className="p-3">
                         <div className="mb-3 font-semibold text-foreground md:hidden">{activeColumn}</div>
-                        <PhaseList goalId={goal.id} goalName={goal.name} level={activeColumn!} phasesMap={phasesMap} editable={editable} horizontal />
+                        <PhaseList goalId={goal.id} goalName={goal.name} level={activeColumn!} phasesMap={phasesMap} wordLists={wordLists} editable={editable} horizontal />
                       </div>
                     ) : (
                       <>
                         {columns.map((lvl, i) => (
                           <div key={lvl} className={`p-3 border-b md:border-b-0 border-border ${i < columns.length - 1 ? "md:border-r" : ""}`}>
                             <div className="mb-3 font-semibold text-foreground md:hidden">{lvl}</div>
-                            <PhaseList goalId={goal.id} goalName={goal.name} level={lvl} phasesMap={phasesMap} editable={editable} />
+                            <PhaseList goalId={goal.id} goalName={goal.name} level={lvl} phasesMap={phasesMap} wordLists={wordLists} editable={editable} />
                           </div>
                         ))}
                       </>

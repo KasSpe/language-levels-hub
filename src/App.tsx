@@ -11,6 +11,8 @@ import GoalLevelDetail from "./pages/GoalLevelDetail";
 import GoalDetail from "./pages/GoalDetail";
 import PhaseOrder from "./pages/PhaseOrder";
 import A1Goals from "./pages/A1Goals";
+import WordList from "./pages/WordList";
+import WordLists from "./pages/WordLists";
 import { AuthProvider } from "./hooks/useAuth";
 import ProtectedRoute from "./components/ProtectedRoute";
 
@@ -30,6 +32,8 @@ const App = () => (
             <Route path="/doel/:goalId/:level" element={<GoalLevelDetail />} />
             <Route path="/volgorde" element={<PhaseOrder />} />
             <Route path="/a1-doelen" element={<A1Goals />} />
+            <Route path="/woordenlijsten" element={<WordLists />} />
+            <Route path="/woordenlijst/:id" element={<WordList />} />
             <Route
               path="/admin"
               element={
