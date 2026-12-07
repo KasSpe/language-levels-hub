@@ -105,11 +105,29 @@ export const PhaseOverview = ({
               <HighlightText text={p.label} tokens={tokens} />
             </div>
             {subs.length > 0 ? (
-              <ul className="mt-1 divide-y divide-border/60">
-                {subs.map((s, i) => (
-                  <SubgoalLine key={i} s={s} tokens={tokens} wordListId={wordListId} />
-                ))}
-              </ul>
+              <>
+                {p.row?.title && p.row.title !== "—" && !/^(Start|Inoefening|Verdieping)\b/.test(p.row.title) && (
+                  <div className="italic text-muted-foreground">
+                    <HighlightText text={p.row.title} tokens={tokens} />
+                  </div>
+                )}
+                <ul className="mt-1 divide-y divide-border/60">
+                  {subs.map((s, i) => (
+                    <SubgoalLine key={i} s={s} tokens={tokens} wordListId={wordListId} />
+                  ))}
+                </ul>
+                {p.row && p.row.examples.length > 0 && (
+                  <div className="mt-1 text-sm text-muted-foreground">
+                    <span className="font-medium text-foreground/80">Voorbeelden: </span>
+                    {p.row.examples.map((ex, i) => (
+                      <span key={i}>
+                        {i > 0 && " · "}
+                        <HighlightText text={ex} tokens={tokens} />
+                      </span>
+                    ))}
+                  </div>
+                )}
+              </>
             ) : (
               <>
                 {p.row?.title && p.row.title !== "—" && (
