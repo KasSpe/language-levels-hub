@@ -285,9 +285,9 @@ async function handleApi(request: Request, env: Env, url: URL): Promise<Response
   if (path === "/api/word-lists") {
     const { results } = await db
       .prepare(
-        `SELECT w.id, w.goal_id, w.level, w.title, json_array_length(w.words) AS word_count
+        `SELECT w.id, w.goal_id, g.name AS goal_name, w.level, w.title, json_array_length(w.words) AS word_count
          FROM word_lists w JOIN goals g ON g.id = w.goal_id
-         ORDER BY CASE w.level WHEN 'ALFA' THEN 0 WHEN 'A1' THEN 1 WHEN 'A2' THEN 2 ELSE 3 END, g.sort_order`,
+         ORDER BY g.sort_order, CASE w.level WHEN 'ALFA' THEN 0 WHEN 'A1' THEN 1 WHEN 'A2' THEN 2 ELSE 3 END`,
       )
       .all<Row>();
     return json(results);
