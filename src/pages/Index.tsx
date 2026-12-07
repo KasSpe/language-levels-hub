@@ -16,7 +16,7 @@ const Index = () => {
             <Link to="/a1-doelen">A1 Doelen</Link>
           </Button>
           <Button asChild variant="outline">
-            <Link to="/volgorde">Fases ordenen</Link>
+            <Link to="/volgorde">Leerlijn</Link>
           </Button>
           <Button asChild variant="outline">
             <Link to="/woordenlijsten">Woordenlijsten</Link>
