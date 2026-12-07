@@ -69,7 +69,9 @@ const PhaseList = ({
                 {row && row.bullets.length > 0 && (
                   <ul className="list-disc pl-5 text-muted-foreground mt-1">
                     {row.bullets.map((b, i) => (
-                      <li key={i} className="[overflow-wrap:anywhere]">{b}</li>
+                      <li key={i} className="[overflow-wrap:anywhere]">
+                        <TitleWithWordList title={b} wordListId={wordLists.get(`${goalId}|${level}`)?.id} />
+                      </li>
                     ))}
                   </ul>
                 )}
