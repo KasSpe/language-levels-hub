@@ -37,7 +37,7 @@ const WordLists = () => {
           <ArrowLeft className="h-4 w-4" /> Terug naar overzicht
         </Link>
         <h1 className="text-3xl font-bold mb-2">Woordenlijsten</h1>
-        <p className="mb-6 text-sm text-muted-foreground">Per onderwerp een woordenlijst voor elk niveau, opbouwend van ALFA tot B1.</p>
+        <p className="mb-6 text-sm text-muted-foreground">Per onderwerp de woordenlijsten op de niveaus waar de leerlijn er een vraagt.</p>
         {isLoading && <div className="text-muted-foreground">Laden…</div>}
         {topics.length > 0 && (
           <div className="overflow-x-auto rounded-lg border border-border">
